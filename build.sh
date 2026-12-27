@@ -21,7 +21,7 @@ lb config \
   --bootappend-live "boot=live components quiet splash hostname=weos locales=cs_CZ.UTF-8 keyboard-layouts=cz timezone=Europe/Prague"
 # Boot menu z USB bez loga a nazvu Debianu
 rm -rf config/bootloaders
-cp -rL /usr/share/live/build/bootloaders config/bootloaders
+cp -a /usr/share/live/build/bootloaders config/bootloaders
 find config/bootloaders -type f \( -name '*.cfg' -o -name '*.svg' -o -name '*.svg.in' -o -name '*.txt' \) \
   -exec sed -i 's/Debian GNU\/Linux/WE OS/g; s/Debian/WE OS/g' {} +
 find config/bootloaders -type f -name 'splash*.svg*' | while read -r f; do
