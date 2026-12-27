@@ -1,4 +1,6 @@
-# WE OS 1.0
+# WE OS™ 1.0
+
+© 2026 Jakub Fríbl
 
 Linux postaveny na Debianu 13: GNOME s vlastnim vzhledem ve stylu prohlizece, vlastni barvy a tapeta.
 Jen pro 64bit PC (Intel/AMD).
@@ -73,10 +75,14 @@ zapni si dvoufazove prihlaseni.
 
 ## Vzhled prohlizece
 - Nahore karty, pod nimi sipky a adresni radek. Vpravo hodiny, Wi-Fi a baterie.
-- **Plocha** je prvni karta. **+** otevre vsechny aplikace. Windows klavesa: prehled.
+- **Plocha** je prvni karta. **+** otevre vsechny aplikace. Windows klavesa: prehled karet.
 - Sipky prepinaji na predchozi a dalsi kartu.
 - Do radku napis nazev aplikace, adresu nebo hledany vyraz. Esc psani ukonci.
 - **◫** da dve naposledy pouzite karty vedle sebe, **❐** udela plovouci okno.
 
 Google Chrome se stahne sam po instalaci systemu; prihlasis se v nem ke Googlu.
 Do te doby (a v live rezimu) se weby otviraji ve Firefoxu.
+
+## Zkratky
+Ctrl+Tab dalsi karta, Ctrl+Shift+Tab predchozi, Super+W zavrit, Super+K adresni radek.
+Ctrl+Tab plati pro karty systemu, v aplikacich uz ho nepouzijes.

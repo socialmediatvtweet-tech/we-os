@@ -19,7 +19,7 @@ accent-color='teal'
 clock-show-weekday=true
 
 [org/gnome/desktop/wm/preferences]
-button-layout='close,minimize,maximize:'
+button-layout=':'
 
 [org/gnome/desktop/background]
 picture-uri='file:///usr/share/backgrounds/we/we.png'

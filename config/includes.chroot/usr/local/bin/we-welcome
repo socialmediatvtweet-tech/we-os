@@ -1,0 +1,13 @@
+#!/bin/sh
+f="$HOME/.config/we-welcome-done"
+[ -e "$f" ] && exit 0
+zenity --info --no-markup --width=480 --title="Vítej ve WE OS" --text="Nahoře jsou karty a pod nimi adresní řádek.
+
+Ctrl+Tab: další karta
+Ctrl+Shift+Tab: předchozí karta
+Super+W: zavřít kartu
+Super+K: psát do adresního řádku
+
+Programy instaluješ v obchodě se softwarem nebo dvojklikem na soubor.
+Android a Chrome se připraví po instalaci systému, chce to internet."
+mkdir -p "$HOME/.config" && touch "$f"

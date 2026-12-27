@@ -1,0 +1,32 @@
+Window.SetBackgroundTopColor(0.04, 0.11, 0.20);
+Window.SetBackgroundBottomColor(0.04, 0.11, 0.20);
+cx = Window.GetWidth() / 2;
+cy = Window.GetHeight() / 2;
+logo = Sprite(Image("logo.png"));
+logo.SetPosition(cx - 90, cy - 150, 1);
+for (i = 0; i < 24; i++) frame[i] = Image("s" + i + ".png");
+spin = Sprite(frame[0]);
+spin.SetPosition(cx - 36, cy + 80, 1);
+t = 0;
+fun refresh() {
+  t++;
+  spin.SetImage(frame[Math.Int(t / 2) % 24]);
+  logo.SetOpacity(0.85 + 0.15 * Math.Sin(t / 12));
+}
+Plymouth.SetRefreshFunction(refresh);
+
+# heslo k sifrovanemu disku
+msg = Sprite();
+fun show(text) {
+  img = Image.Text(text, 1, 1, 1);
+  msg.SetImage(img);
+  msg.SetPosition(cx - img.GetWidth() / 2, cy + 190, 2);
+}
+fun password(prompt, bullets) {
+  stars = "";
+  for (i = 0; i < bullets; i++) stars += "*";
+  show("Heslo k disku: " + stars);
+}
+fun normal() { msg.SetImage(Image.Text("", 1, 1, 1)); }
+Plymouth.SetDisplayPasswordFunction(password);
+Plymouth.SetDisplayNormalFunction(normal);

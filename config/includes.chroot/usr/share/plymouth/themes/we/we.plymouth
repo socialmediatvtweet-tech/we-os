@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=WE OS
+Description=Animace WE OS
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/we
+ScriptFile=/usr/share/plymouth/themes/we/we.script

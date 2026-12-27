@@ -1,0 +1,14 @@
+#!/bin/sh
+# Jen webova stranka, bez list Firefoxu (zvlastni profil).
+p="$HOME/.config/we-web"
+mkdir -p "$p/chrome"
+cat > "$p/user.js" <<'END'
+user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
+user_pref("browser.link.open_newwindow", 2);
+user_pref("browser.shell.checkDefaultBrowser", false);
+user_pref("browser.aboutwelcome.enabled", false);
+user_pref("datareporting.policy.dataSubmissionPolicyBypassNotification", true);
+user_pref("browser.tabs.inTitlebar", 0);
+END
+echo '#TabsToolbar, #nav-bar, #PersonalToolbar { visibility: collapse !important; }' > "$p/chrome/userChrome.css"
+exec firefox-esr --profile "$p" --new-window "$1"

@@ -15,3 +15,21 @@
 .we-bar .panel-button { color: #202124; }
 .we-url StLabel { color: #5f6368; }
 .we-bar .system-status-icon { icon-size: 16px; }
+/* bile nabidky a oznameni, nezavisle na motivu */
+.notification-banner, .popup-menu-content, .quick-settings, .quick-toggle-menu { background-color: #ffffff; color: #202124; border-color: #dee1e6; }
+.notification-banner StLabel, .notification-banner StIcon, .popup-menu-content StLabel, .popup-menu-content StIcon, .quick-settings StLabel, .quick-settings StIcon { color: #202124; }
+.quick-settings .quick-toggle, .quick-settings .icon-button, .datemenu-popover .message { background-color: #f1f3f4; }
+.quick-settings .quick-toggle:checked { background-color: #21918a; }
+.quick-settings .quick-toggle:checked StLabel, .quick-settings .quick-toggle:checked StIcon { color: #ffffff; }
+/* kalendar */
+.calendar .calendar-day, .calendar .calendar-day-heading, .calendar .calendar-month-label, .calendar .calendar-month-header .pager-button, .calendar .calendar-week-number { background-color: transparent; color: #202124; }
+.calendar .calendar-other-month { color: #9aa0a6; }
+.calendar .calendar-today { background-color: #21918a; color: #ffffff; }
+.datemenu-popover .events-button, .datemenu-popover .world-clocks-button, .datemenu-popover .weather-button, .datemenu-popover .message-list-clear-button { background-color: #f1f3f4; color: #202124; }
+.we-hint { background-color: #202124; color: #ffffff; padding: 4px 10px; border-radius: 6px; font-size: 9.5pt; }
+.datemenu-popover .toggle-switch { background-color: #bdc1c6; border-radius: 99px; }
+.datemenu-popover .toggle-switch:checked { background-color: #21918a; }
+.we-cards { background-color: #dee1e6; }
+.we-card { background-color: #ffffff; color: #202124; border-radius: 14px; padding: 8px; spacing: 6px; }
+.we-card:hover { background-color: #cfe9e7; }
+.we-empty { color: #202124; font-size: 14pt; }

@@ -26,7 +26,6 @@ gnome-software-plugin-flatpak
 podman
 distrobox
 gnome-boxes
-virt-manager
 qemu-system-x86
 # zabezpeceni
 apparmor
@@ -48,3 +47,5 @@ uidmap
 # aktualizace
 curl
 ca-certificates
+# uvitaci okno
+zenity
