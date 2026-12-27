@@ -1,0 +1,19 @@
+#!/bin/sh
+# Nainstaluje APK; Android spusti sam na pozadi.
+say() { notify-send "WE OS" "$1"; }
+[ -f /var/lib/waydroid/waydroid.cfg ] || { say "Android se jeste stahuje. Zkus to pozdeji."; exit 1; }
+wait_up() {
+  waydroid status | grep -q 'Session:.*RUNNING' || { waydroid session start >/dev/null 2>&1 & }
+  i=0
+  until [ "$(waydroid prop get sys.boot_completed 2>/dev/null)" = "1" ]; do
+    i=$((i+1)); [ $i -gt 90 ] && { say "Android se nepodarilo spustit."; exit 1; }
+    sleep 1
+  done
+}
+say "Instaluji aplikaci..."
+wait_up
+if [ "$(waydroid prop get persist.waydroid.multi_windows)" != "true" ]; then
+  waydroid prop set persist.waydroid.multi_windows true
+  waydroid session stop; wait_up
+fi
+if waydroid app install "$1"; then say "Hotovo, aplikaci najdes v nabidce."; else say "Instalace selhala."; fi

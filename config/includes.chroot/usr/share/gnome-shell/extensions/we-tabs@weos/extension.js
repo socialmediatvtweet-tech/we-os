@@ -1,0 +1,344 @@
+// WE OS: plocha ve vzhledu prohlizece (GNOME 48)
+import Clutter from 'gi://Clutter';
+import Gio from 'gi://Gio';
+import GLib from 'gi://GLib';
+import Meta from 'gi://Meta';
+import Shell from 'gi://Shell';
+import St from 'gi://St';
+import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
+import * as Main from 'resource:///org/gnome/shell/ui/main.js';
+
+const DESKTOP_APPS = [
+    ['org.gnome.Nautilus.desktop'],
+    ['google-chrome.desktop', 'firefox-esr.desktop'],
+    ['org.gnome.Software.desktop'],
+    ['org.gnome.Settings.desktop'],
+];
+
+export default class WeTabs extends Extension {
+    enable() {
+        this._tabs = new Map();
+        this._floating = new Set();
+        this._timers = new Set();
+        this._signals = [];
+        this._last = [];
+        this._grab = null;
+
+        this._buildBar();
+        this._buildDesktop();
+        this._hidePanel();
+
+        const on = (obj, name, fn) => this._signals.push([obj, obj.connect(name, fn)]);
+        on(global.display, 'window-created', (_d, w) => this._later(() => this._add(w, true)));
+        on(global.display, 'notify::focus-window', () => this._refresh());
+        on(global.workspace_manager, 'active-workspace-changed', () => this._refresh());
+        on(Main.overview, 'showing', () => this._refresh(true));
+        on(Main.overview, 'hidden', () => this._refresh(false));
+        on(Main.layoutManager, 'monitors-changed', () => this._place());
+
+        global.get_window_actors().forEach(a => this._add(a.meta_window));
+        this._place();
+        this._refresh();
+    }
+
+    disable() {
+        this._ungrab();
+        this._signals.forEach(([obj, id]) => obj.disconnect(id));
+        this._timers.forEach(id => GLib.source_remove(id));
+        this._tabs.forEach((t, w) => t.ids.forEach(id => w.disconnect(id)));
+        this._restorePanel();
+        Main.layoutManager.removeChrome(this._bar);
+        Main.layoutManager.removeChrome(this._desk);
+        this._bar.destroy();
+        this._desk.destroy();
+        this._tabs = this._floating = this._timers = this._signals = this._last = null;
+        this._bar = this._desk = this._strip = this._list = this._home = this._entry = null;
+    }
+
+    // --- vzhled ---
+    _buildBar() {
+        this._bar = new St.BoxLayout({style_class: 'we-bar', vertical: true, reactive: true});
+        this._strip = new St.BoxLayout({style_class: 'we-strip'});
+        this._home = this._button('Plocha', () => this._desktop(), 'we-tab');
+        this._list = new St.BoxLayout();
+        this._strip.add_child(this._home);
+        this._strip.add_child(this._list);
+        this._strip.add_child(this._button('+', () => Main.overview.show(2), 'we-tool'));
+        this._strip.add_child(new St.Widget({x_expand: true}));
+
+        const tools = new St.BoxLayout({style_class: 'we-toolbar'});
+        tools.add_child(this._button('←', () => this._step(-1), 'we-tool'));
+        tools.add_child(this._button('→', () => this._step(1), 'we-tool'));
+        this._entry = new St.Entry({
+            hint_text: 'Hledej na webu nebo mezi aplikacemi',
+            style_class: 'we-url', can_focus: true, x_expand: true,
+        });
+        this._entry.connect('captured-event', (_a, e) => {
+            if (e.type() === Clutter.EventType.BUTTON_PRESS)
+                this._grabEntry();
+            return Clutter.EVENT_PROPAGATE;
+        });
+        this._entry.clutter_text.connect('activate', () => this._open(this._entry.get_text()));
+        tools.add_child(this._entry);
+        tools.add_child(this._button('◫', () => this._split(), 'we-tool'));
+        tools.add_child(this._button('❐', () => this._toggleFloat(), 'we-tool'));
+
+        this._bar.add_child(this._strip);
+        this._bar.add_child(tools);
+        this._bar.connect('captured-event', (_a, e) => this._onGrabbedEvent(e));
+        Main.layoutManager.addChrome(this._bar, {affectsStruts: true, trackFullscreen: true});
+    }
+
+    _buildDesktop() {
+        this._desk = new St.BoxLayout({style_class: 'we-desk'});
+        const apps = Shell.AppSystem.get_default();
+        DESKTOP_APPS.forEach(ids => {
+            const app = ids.map(id => apps.lookup_app(id)).find(a => a);
+            if (!app)
+                return;
+            const box = new St.BoxLayout({vertical: true});
+            box.add_child(app.create_icon_texture(64));
+            box.add_child(new St.Label({text: app.get_name(), x_align: Clutter.ActorAlign.CENTER}));
+            const b = new St.Button({child: box, style_class: 'we-app'});
+            b.connect('clicked', () => app.activate());
+            this._desk.add_child(b);
+        });
+        Main.layoutManager.addChrome(this._desk);
+    }
+
+    _place() {
+        const m = Main.layoutManager.primaryMonitor;
+        this._bar.set_position(m.x, m.y);
+        this._bar.set_width(m.width);
+        const [, width] = this._desk.get_preferred_width(-1);
+        this._desk.set_position(m.x + Math.floor((m.width - width) / 2), m.y + Math.floor(m.height * 0.4));
+        this._resizeTabs();
+    }
+
+    // stavovou listu GNOME schovat a hodiny s nastavenim presunout k adrese
+    _hidePanel() {
+        const {quickSettings, dateMenu} = Main.panel.statusArea;
+        this._moved = [dateMenu.container, quickSettings.container].map(actor => {
+            const parent = actor.get_parent();
+            const index = parent.get_children().indexOf(actor);
+            parent.remove_child(actor);
+            this._strip.add_child(actor);
+            return {actor, parent, index};
+        });
+        Main.layoutManager.untrackChrome(Main.layoutManager.panelBox);
+        Main.layoutManager.panelBox.hide();
+    }
+
+    _restorePanel() {
+        this._moved.reverse().forEach(({actor, parent, index}) => {
+            this._strip.remove_child(actor);
+            parent.insert_child_at_index(actor, index);
+        });
+        this._moved = null;
+        Main.layoutManager.panelBox.show();
+        Main.layoutManager.trackChrome(Main.layoutManager.panelBox, {affectsStruts: true, trackFullscreen: true});
+    }
+
+    _button(label, action, style) {
+        const b = new St.Button({label, style_class: style, y_align: Clutter.ActorAlign.CENTER});
+        b.connect('clicked', action);
+        return b;
+    }
+
+    // --- psani do adresniho radku ---
+    _grabEntry() {
+        if (!this._grab)
+            this._grab = Main.pushModal(this._bar, {actionMode: Shell.ActionMode.NORMAL});
+        this._entry.grab_key_focus();
+    }
+
+    _ungrab() {
+        if (!this._grab)
+            return;
+        Main.popModal(this._grab);
+        this._grab = null;
+        global.stage.set_key_focus(null);
+    }
+
+    _onGrabbedEvent(e) {
+        if (!this._grab)
+            return Clutter.EVENT_PROPAGATE;
+        const escape = e.type() === Clutter.EventType.KEY_PRESS && e.get_key_symbol() === Clutter.KEY_Escape;
+        const outside = e.type() === Clutter.EventType.BUTTON_PRESS &&
+            !this._entry.contains(global.stage.get_event_actor(e));
+        if (!escape && !outside)
+            return Clutter.EVENT_PROPAGATE;
+        this._ungrab();
+        return Clutter.EVENT_STOP;
+    }
+
+    // --- karty ---
+    _later(fn) {
+        const id = GLib.timeout_add(GLib.PRIORITY_DEFAULT, 250, () => {
+            this._timers.delete(id);
+            fn();
+            return GLib.SOURCE_REMOVE;
+        });
+        this._timers.add(id);
+    }
+
+    _add(w, isNew = false) {
+        if (!w || this._tabs.has(w) || w.skip_taskbar || w.get_window_type() !== Meta.WindowType.NORMAL)
+            return;
+        const tab = new St.BoxLayout({style_class: 'we-tab'});
+        const content = new St.BoxLayout({style_class: 'we-title'});
+        const app = Shell.WindowTracker.get_default().get_window_app(w);
+        if (app)
+            content.add_child(app.create_icon_texture(16));
+        const label = new St.Label({text: w.get_title() || 'Okno', y_align: Clutter.ActorAlign.CENTER, x_expand: true});
+        content.add_child(label);
+        const main = new St.Button({child: content, x_expand: true});
+        main.connect('clicked', () => this._show(w));
+        tab.add_child(main);
+        tab.add_child(this._button('×', () => w.delete(global.get_current_time()), 'we-close'));
+        this._list.add_child(tab);
+        const ids = [
+            w.connect('notify::title', () => label.set_text(w.get_title() || 'Okno')),
+            w.connect('notify::minimized', () => this._refresh()),
+            w.connect('unmanaged', () => this._remove(w)),
+        ];
+        this._tabs.set(w, {tab, main, label, ids});
+        if (isNew)
+            this._ownScreen(w);
+        if (w.can_maximize())
+            w.maximize(Meta.MaximizeFlags.BOTH);
+        this._resizeTabs();
+        this._refresh();
+    }
+
+    _remove(w) {
+        const t = this._tabs.get(w);
+        if (!t)
+            return;
+        t.ids.forEach(id => w.disconnect(id));
+        t.tab.destroy();
+        this._tabs.delete(w);
+        this._floating.delete(w);
+        this._last = this._last.filter(x => x !== w);
+        this._resizeTabs();
+        this._refresh();
+    }
+
+    _show(w) {
+        Main.overview.hide();
+        Main.activateWindow(w);
+    }
+
+    // karty se zuzuji, kdyz jich pribyva
+    _resizeTabs() {
+        const m = Main.layoutManager.primaryMonitor;
+        const width = Math.max(70, Math.min(210, Math.floor((m.width - 420) / Math.max(1, this._tabs.size))));
+        this._tabs.forEach(t => t.tab.set_width(width));
+    }
+
+    _refresh(overview = Main.overview.visible) {
+        const focus = global.display.focus_window;
+        if (this._tabs.has(focus))
+            this._last = [focus, ...this._last.filter(x => x !== focus)];
+        const ws = global.workspace_manager.get_active_workspace();
+        const empty = ![...this._tabs.keys()].some(w => !w.minimized && w.get_workspace() === ws);
+        this._desk.visible = empty && !overview;
+        const mark = (actor, on) => on ? actor.add_style_class_name('active') : actor.remove_style_class_name('active');
+        mark(this._home, empty);
+        this._tabs.forEach((t, w) => mark(t.tab, !empty && w === focus));
+    }
+
+    _desktop() {
+        Main.overview.hide();
+        this._tabs.forEach((_t, w) => w.minimize());
+        this._refresh(false);
+    }
+
+    // sipky: predchozi a dalsi karta, plocha je prvni
+    _step(by) {
+        const all = [null, ...this._tabs.keys()];
+        const f = global.display.focus_window;
+        const now = this._desk.visible ? 0 : Math.max(0, all.indexOf(f));
+        const next = all[(now + by + all.length) % all.length];
+        if (next)
+            this._show(next);
+        else
+            this._desktop();
+    }
+
+    // kazde okno na vlastni obrazovku, v prehledu tvori pas
+    _ownScreen(w) {
+        const ws = w.get_workspace();
+        const shared = ws && ws.list_windows().some(o => o !== w && this._tabs.has(o));
+        if (!shared)
+            return;
+        const wm = global.workspace_manager;
+        let target = null;
+        for (let i = 0; i < wm.n_workspaces && !target; i++) {
+            const c = wm.get_workspace_by_index(i);
+            if (!c.list_windows().some(o => this._tabs.has(o)))
+                target = c;
+        }
+        target ??= wm.append_new_workspace(false, global.get_current_time());
+        w.change_workspace(target);
+        target.activate_with_focus(w, global.get_current_time());
+    }
+
+    // posledni dve pouzite karty vedle sebe
+    _split() {
+        const pair = this._last.filter(w => !w.minimized).slice(0, 2);
+        if (pair.length < 2) {
+            Main.notify('WE OS', 'Nejdřív klikni na dvě karty, které chceš mít vedle sebe.');
+            return;
+        }
+        const screen = pair[0].get_workspace();
+        pair[1].change_workspace(screen);
+        screen.activate(global.get_current_time());
+        pair.forEach((w, i) => {
+            const a = w.get_work_area_current_monitor();
+            const half = Math.floor(a.width / 2);
+            w.unmaximize(Meta.MaximizeFlags.BOTH);
+            w.move_resize_frame(true, a.x + i * half, a.y, half, a.height);
+            w.activate(global.get_current_time());
+        });
+    }
+
+    _toggleFloat() {
+        const w = this._last[0];
+        if (!w)
+            return;
+        if (this._floating.delete(w)) {
+            w.maximize(Meta.MaximizeFlags.BOTH);
+            w.unmake_above();
+        } else {
+            this._floating.add(w);
+            const a = w.get_work_area_current_monitor();
+            w.unmaximize(Meta.MaximizeFlags.BOTH);
+            w.move_resize_frame(true, a.x + a.width * 0.2, a.y + a.height * 0.15, a.width * 0.6, a.height * 0.7);
+            w.make_above();
+        }
+    }
+
+    // adresni radek: aplikace, adresa, nebo hledani
+    _open(text) {
+        const t = text.trim();
+        if (!t)
+            return;
+        this._entry.set_text('');
+        this._ungrab();
+        Main.overview.hide();
+
+        const app = t.length > 1 && Gio.AppInfo.get_all().find(a =>
+            a.should_show() && a.get_display_name().toLowerCase().startsWith(t.toLowerCase()));
+        if (app) {
+            app.launch([], global.create_app_launch_context(0, -1));
+            return;
+        }
+        const isUrl = /^(https?:\/\/)?[^\s\/]+\.[a-z]{2,}(\/\S*)?$/i.test(t);
+        const url = isUrl ? (t.startsWith('http') ? t : `https://${t}`)
+            : `https://www.google.com/search?q=${encodeURIComponent(t)}`;
+        const chrome = GLib.find_program_in_path('google-chrome-stable');
+        GLib.spawn_async(null, chrome ? [chrome, `--app=${url}`] : ['/usr/bin/firefox-esr', '--new-window', url],
+            null, GLib.SpawnFlags.DEFAULT, null);
+    }
+}

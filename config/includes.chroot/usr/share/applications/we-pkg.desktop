@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Instalovat nebo spustit balicek
+Exec=/usr/local/bin/we-pkg %f
+Icon=system-software-install
+NoDisplay=true
+MimeType=application/vnd.debian.binary-package;application/x-deb;application/x-rpm;application/vnd.appimage;application/x-iso9660-appimage;

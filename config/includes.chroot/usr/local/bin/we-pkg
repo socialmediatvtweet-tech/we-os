@@ -1,0 +1,22 @@
+#!/bin/bash
+# Instalace .deb/.rpm a spusteni AppImage.
+f=$(realpath "$1") || exit 1
+case "${f,,}" in
+  *.appimage) chmod +x "$f" 2>/dev/null; exec "$f" ;;
+esac
+# .deb a .rpm otevrit v terminalu, at je videt prubeh
+[ "$2" = "--run" ] || exec kgx -- "$0" "$f" --run
+case "${f,,}" in
+  *.deb) sudo apt install "$f" ;;
+  *.rpm)
+    mkdir -p "$HOME/.cache/we" && cp "$f" "$HOME/.cache/we/pkg.rpm"
+    distrobox list | grep -qw we-fedora ||
+      distrobox create -Y -n we-fedora -i registry.fedoraproject.org/fedora:latest
+    distrobox enter we-fedora -- sh -c '
+      p="$HOME/.cache/we/pkg.rpm"
+      sudo dnf install "$p" || exit 1
+      rpm -qlp "$p" | grep "^/usr/share/applications/.*\.desktop$" |
+      while read -r d; do distrobox-export --app "$(basename "$d" .desktop)"; done' ;;
+  *) echo "Neznamy typ souboru." ;;
+esac
+read -rp "Enter zavre okno. "

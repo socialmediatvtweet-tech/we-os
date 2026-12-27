@@ -1,0 +1,26 @@
+#!/bin/bash
+# Aktualizace WE OS: balicky z Debianu + zmeny z tveho repozitare na GitHubu.
+main() {
+  set -euo pipefail
+  [ "$(id -u)" = 0 ] || exec sudo "$0"
+  . /etc/we-update.conf
+  [ -n "${REPO:-}" ] || { echo "Dopln REPO=jmeno/repozitar do /etc/we-update.conf"; return 1; }
+  tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
+  echo "Stahuji zmeny z github.com/$REPO ..."
+  curl -fsSL "https://github.com/$REPO/archive/HEAD.tar.gz" | tar xz -C "$tmp" --strip-components=1
+  read -rp "Pouzit zmeny z tohoto repozitare na system? [a/N] " ok
+  [ "$ok" = a ] || return 0
+  apt-get update
+  apt-get full-upgrade
+  grep -Ev '^\s*(#|$)' "$tmp/config/package-lists/we.list.chroot" | xargs apt-get install -y
+  cp -r --remove-destination "$tmp/config/includes.chroot/." /
+  chmod +x /usr/local/bin/we-*
+  [ -f "$tmp/update.sh" ] && sh "$tmp/update.sh"
+  dconf update
+  systemctl daemon-reload
+  sysctl --system >/dev/null
+  update-grub
+  flatpak update -y
+  echo "Hotovo. Restartuj pocitac."
+}
+main "$@"

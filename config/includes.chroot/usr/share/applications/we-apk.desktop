@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Instalovat aplikaci pro Android
+Exec=/usr/local/bin/we-apk %f
+Icon=waydroid
+NoDisplay=true
+MimeType=application/vnd.android.package-archive;

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Aktualizovat WE OS
+Exec=kgx -- sh -c "/usr/local/bin/we-update; read -p 'Enter zavre okno. ' x"
+Icon=system-software-update
+Categories=System;

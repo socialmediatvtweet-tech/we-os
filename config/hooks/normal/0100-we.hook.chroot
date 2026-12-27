@@ -1,0 +1,37 @@
+#!/bin/sh
+set -e
+export DEBIAN_FRONTEND=noninteractive
+
+# Windows aplikace: Wine vcetne 32bit
+dpkg --add-architecture i386
+apt-get update
+apt-get install -y wine wine64 wine32:i386
+
+# Android aplikace: Waydroid z backports
+cat > /etc/apt/sources.list.d/we-backports.sources <<EOF
+Types: deb
+URIs: http://deb.debian.org/debian
+Suites: trixie-backports
+Components: main
+Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+EOF
+apt-get update
+apt-get install -y -t trixie-backports waydroid
+
+# Obchod Flathub
+flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+# Firewall: blokovat prichozi spojeni
+sed -i 's/^ENABLED=.*/ENABLED=yes/' /etc/ufw/ufw.conf
+systemctl enable ufw apparmor we-android we-chrome
+
+# Zamknout prime prihlaseni roota
+passwd -l root
+
+# Nazev systemu
+sed -i 's/^PRETTY_NAME=.*/PRETTY_NAME="WE OS 1.0"/' /usr/lib/os-release
+
+dconf update
+chmod +x /usr/local/bin/we-apk
+chmod +x /usr/local/bin/we-pkg
+chmod +x /usr/local/bin/we-update

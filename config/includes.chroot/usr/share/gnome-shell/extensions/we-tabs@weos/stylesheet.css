@@ -1,0 +1,17 @@
+.we-bar { background-color: #dee1e6; color: #202124; font-size: 10.5pt; }
+.we-strip { padding: 6px 8px 0 8px; height: 36px; }
+.we-toolbar { padding: 5px 8px; background-color: #ffffff; spacing: 4px; }
+.we-tab { padding: 0 10px; height: 36px; border-radius: 10px 10px 0 0; color: #202124; }
+.we-tab:hover { background-color: #eceef1; }
+.we-tab.active { background-color: #ffffff; }
+.we-title { spacing: 6px; }
+.we-close { padding: 0 4px; color: #5f6368; }
+.we-tool { padding: 2px 10px; border-radius: 99px; font-size: 13pt; color: #3c4043; }
+.we-tool:hover, .we-close:hover { background-color: rgba(0,0,0,0.08); }
+.we-url { padding: 5px 14px; border-radius: 99px; background-color: #f1f3f4; color: #202124; }
+.we-desk { spacing: 28px; }
+.we-app { padding: 12px; width: 110px; border-radius: 12px; color: #ffffff; }
+.we-app:hover { background-color: rgba(255,255,255,0.15); }
+.we-bar .panel-button { color: #202124; }
+.we-url StLabel { color: #5f6368; }
+.we-bar .system-status-icon { icon-size: 16px; }

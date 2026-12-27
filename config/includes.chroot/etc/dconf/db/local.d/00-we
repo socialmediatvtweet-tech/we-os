@@ -1,0 +1,35 @@
+[org/gnome/shell]
+enabled-extensions=['we-tabs@weos']
+favorite-apps=['org.gnome.Nautilus.desktop', 'firefox-esr.desktop', 'org.gnome.Software.desktop', 'org.gnome.Console.desktop', 'org.gnome.Settings.desktop']
+
+[org/gnome/shell/extensions/dash-to-dock]
+dock-position='BOTTOM'
+dock-fixed=false
+extend-height=false
+dash-max-icon-size=48
+transparency-mode='FIXED'
+background-opacity=0.35
+running-indicator-style='DASHES'
+show-apps-at-top=true
+
+[org/gnome/desktop/interface]
+icon-theme='Papirus'
+font-name='Inter 11'
+accent-color='teal'
+clock-show-weekday=true
+
+[org/gnome/desktop/wm/preferences]
+button-layout='close,minimize,maximize:'
+
+[org/gnome/desktop/background]
+picture-uri='file:///usr/share/backgrounds/we/we.png'
+picture-uri-dark='file:///usr/share/backgrounds/we/we.png'
+
+[org/gnome/desktop/screensaver]
+lock-enabled=true
+
+[org/gnome/desktop/session]
+idle-delay=uint32 300
+
+[org/gnome/mutter]
+dynamic-workspaces=true

@@ -1,0 +1,11 @@
+[Default Applications]
+application/x-ms-dos-executable=we-exe.desktop
+application/x-msdownload=we-exe.desktop
+application/vnd.microsoft.portable-executable=we-exe.desktop
+application/x-msi=we-exe.desktop
+application/vnd.android.package-archive=we-apk.desktop
+application/vnd.debian.binary-package=we-pkg.desktop
+application/x-deb=we-pkg.desktop
+application/x-rpm=we-pkg.desktop
+application/vnd.appimage=we-pkg.desktop
+application/x-iso9660-appimage=we-pkg.desktop

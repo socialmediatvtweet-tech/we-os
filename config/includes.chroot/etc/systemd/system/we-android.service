@@ -1,0 +1,15 @@
+[Unit]
+Description=Prvni priprava Androidu pro WE OS
+Wants=network-online.target
+After=network-online.target
+ConditionKernelCommandLine=!boot=live
+ConditionPathExists=!/var/lib/waydroid/waydroid.cfg
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/waydroid init
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target

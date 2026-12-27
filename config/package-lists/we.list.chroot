@@ -1,0 +1,50 @@
+# plocha
+gnome-core
+gnome-tweaks
+gnome-shell-extension-dashtodock
+papirus-icon-theme
+fonts-inter
+plymouth
+plymouth-themes
+# cestina a firmware
+task-czech
+task-czech-desktop
+firmware-linux
+firmware-iwlwifi
+firmware-realtek
+# instalator
+calamares
+calamares-settings-debian
+# bezne programy
+firefox-esr
+libreoffice
+libreoffice-gnome
+vlc
+# podpora aplikaci
+flatpak
+gnome-software-plugin-flatpak
+podman
+distrobox
+gnome-boxes
+virt-manager
+qemu-system-x86
+# zabezpeceni
+apparmor
+apparmor-utils
+ufw
+gufw
+unattended-upgrades
+fwupd
+cryptsetup
+cryptsetup-initramfs
+libnotify-bin
+# dualboot
+os-prober
+ntfs-3g
+gparted
+# balicky z jinych distribuci
+libfuse2t64
+uidmap
+# aktualizace
+curl
+ca-certificates

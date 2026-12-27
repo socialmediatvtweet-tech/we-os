@@ -1,0 +1,15 @@
+[Unit]
+Description=Stazeni Google Chrome
+Wants=network-online.target
+After=network-online.target
+ConditionKernelCommandLine=!boot=live
+ConditionPathExists=!/usr/bin/google-chrome-stable
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'd=$(mktemp -d) && curl -fsSL -o $d/c.deb https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb && chmod 755 $d && DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=600 install -y $d/c.deb'
+Restart=on-failure
+RestartSec=120
+
+[Install]
+WantedBy=multi-user.target
