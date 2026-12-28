@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: fil\n"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Search the web or your apps"
+msgstr "Maghanap sa web o sa iyong mga app"
+
+msgid "Two tabs side by side"
+msgstr "Dalawang tab na magkatabi"
+
+msgid "Floating window"
+msgstr "Lumulutang na window"
+
+msgid "Window"
+msgstr "Window"
+
+msgid "No open tabs"
+msgstr "Walang bukas na tab"
+
+msgid "First click the two tabs you want side by side."
+msgstr "I-click muna ang dalawang tab na gusto mong magkatabi."
+
+msgid "Welcome to WE OS"
+msgstr "Maligayang pagdating sa WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Nasa itaas ang mga tab, at nasa ibaba nito ang address bar."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: susunod na tab"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: nakaraang tab"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: isara ang tab"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: mag-type sa address bar"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Mag-install ng mga app mula sa tindahan o sa pag-double-click sa file."
+
+msgid "A new version is available."
+msgstr "May bagong bersyon."
+
+msgid "Update"
+msgstr "I-update"
+
+msgid "Press Enter to close. "
+msgstr "Pindutin ang Enter para isara. "

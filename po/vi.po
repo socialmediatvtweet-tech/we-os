@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: vi\n"
+
+msgid "Desktop"
+msgstr "Màn hình nền"
+
+msgid "Search the web or your apps"
+msgstr "Tìm trên web hoặc trong ứng dụng"
+
+msgid "Two tabs side by side"
+msgstr "Hai thẻ cạnh nhau"
+
+msgid "Floating window"
+msgstr "Cửa sổ nổi"
+
+msgid "Window"
+msgstr "Cửa sổ"
+
+msgid "No open tabs"
+msgstr "Không có thẻ nào đang mở"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Trước tiên hãy bấm vào hai thẻ bạn muốn đặt cạnh nhau."
+
+msgid "Welcome to WE OS"
+msgstr "Chào mừng đến với WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Các thẻ ở trên cùng, thanh địa chỉ ở bên dưới."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: thẻ tiếp theo"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: thẻ trước"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: đóng thẻ"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: nhập vào thanh địa chỉ"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Cài ứng dụng từ cửa hàng hoặc bằng cách bấm đúp vào tệp."
+
+msgid "A new version is available."
+msgstr "Đã có phiên bản mới."
+
+msgid "Update"
+msgstr "Cập nhật"
+
+msgid "Press Enter to close. "
+msgstr "Nhấn Enter để đóng. "

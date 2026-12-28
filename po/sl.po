@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: sl\n"
+
+msgid "Desktop"
+msgstr "Namizje"
+
+msgid "Search the web or your apps"
+msgstr "Iščite po spletu ali med programi"
+
+msgid "Two tabs side by side"
+msgstr "Dva zavihka drug ob drugem"
+
+msgid "Floating window"
+msgstr "Plavajoče okno"
+
+msgid "Window"
+msgstr "Okno"
+
+msgid "No open tabs"
+msgstr "Ni odprtih zavihkov"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Najprej kliknite zavihka, ki ju želite imeti drug ob drugem."
+
+msgid "Welcome to WE OS"
+msgstr "Dobrodošli v WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Zavihki so na vrhu, pod njimi pa naslovna vrstica."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: naslednji zavihek"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: prejšnji zavihek"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: zapri zavihek"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: pisanje v naslovno vrstico"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Programe namestite iz trgovine ali z dvoklikom na datoteko."
+
+msgid "A new version is available."
+msgstr "Na voljo je nova različica."
+
+msgid "Update"
+msgstr "Posodobi"
+
+msgid "Press Enter to close. "
+msgstr "Pritisnite Enter za zaprtje. "

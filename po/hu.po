@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: hu\n"
+
+msgid "Desktop"
+msgstr "Asztal"
+
+msgid "Search the web or your apps"
+msgstr "Keresés a weben vagy az alkalmazások között"
+
+msgid "Two tabs side by side"
+msgstr "Két lap egymás mellett"
+
+msgid "Floating window"
+msgstr "Lebegő ablak"
+
+msgid "Window"
+msgstr "Ablak"
+
+msgid "No open tabs"
+msgstr "Nincsenek megnyitott lapok"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Először kattintson arra a két lapra, amelyet egymás mellé szeretne tenni."
+
+msgid "Welcome to WE OS"
+msgstr "Üdvözli a WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "A lapok felül vannak, alattuk a címsor."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: következő lap"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: előző lap"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: lap bezárása"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: gépelés a címsorba"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Alkalmazásokat a szoftverboltból vagy egy fájlra duplán kattintva telepíthet."
+
+msgid "A new version is available."
+msgstr "Új verzió érhető el."
+
+msgid "Update"
+msgstr "Frissítés"
+
+msgid "Press Enter to close. "
+msgstr "A bezáráshoz nyomjon Entert. "

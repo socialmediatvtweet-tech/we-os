@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: hr\n"
+
+msgid "Desktop"
+msgstr "Radna površina"
+
+msgid "Search the web or your apps"
+msgstr "Pretražite web ili svoje aplikacije"
+
+msgid "Two tabs side by side"
+msgstr "Dvije kartice jedna pored druge"
+
+msgid "Floating window"
+msgstr "Plutajući prozor"
+
+msgid "Window"
+msgstr "Prozor"
+
+msgid "No open tabs"
+msgstr "Nema otvorenih kartica"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Najprije kliknite dvije kartice koje želite jednu pored druge."
+
+msgid "Welcome to WE OS"
+msgstr "Dobro došli u WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Kartice su na vrhu, a ispod njih je adresna traka."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: sljedeća kartica"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: prethodna kartica"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: zatvori karticu"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: pisanje u adresnu traku"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instalirajte aplikacije iz trgovine ili dvostrukim klikom na datoteku."
+
+msgid "A new version is available."
+msgstr "Dostupna je nova verzija."
+
+msgid "Update"
+msgstr "Ažuriraj"
+
+msgid "Press Enter to close. "
+msgstr "Pritisnite Enter za zatvaranje. "

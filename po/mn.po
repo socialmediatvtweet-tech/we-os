@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: mn\n"
+
+msgid "Desktop"
+msgstr "Ажлын талбар"
+
+msgid "Search the web or your apps"
+msgstr "Вэб эсвэл аппуудаасаа хайх"
+
+msgid "Two tabs side by side"
+msgstr "Хоёр таб зэрэгцүүлэх"
+
+msgid "Floating window"
+msgstr "Хөвөгч цонх"
+
+msgid "Window"
+msgstr "Цонх"
+
+msgid "No open tabs"
+msgstr "Нээлттэй таб алга"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Эхлээд зэрэгцүүлэх хоёр таб дээрээ дарна уу."
+
+msgid "Welcome to WE OS"
+msgstr "WE OS-д тавтай морил"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Табууд дээр, хаягийн мөр доор нь байна."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: дараагийн таб"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: өмнөх таб"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: таб хаах"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: хаягийн мөрөнд бичих"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Аппыг дэлгүүрээс эсвэл файл дээр хоёр дарж суулгана."
+
+msgid "A new version is available."
+msgstr "Шинэ хувилбар гарсан байна."
+
+msgid "Update"
+msgstr "Шинэчлэх"
+
+msgid "Press Enter to close. "
+msgstr "Хаахын тулд Enter дарна уу. "

@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: sv\n"
+
+msgid "Desktop"
+msgstr "Skrivbord"
+
+msgid "Search the web or your apps"
+msgstr "Sök på webben eller bland dina program"
+
+msgid "Two tabs side by side"
+msgstr "Två flikar sida vid sida"
+
+msgid "Floating window"
+msgstr "Flytande fönster"
+
+msgid "Window"
+msgstr "Fönster"
+
+msgid "No open tabs"
+msgstr "Inga öppna flikar"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Klicka först på de två flikar du vill ha sida vid sida."
+
+msgid "Welcome to WE OS"
+msgstr "Välkommen till WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Flikarna finns högst upp, med adressfältet under."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: nästa flik"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: föregående flik"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: stäng flik"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: skriv i adressfältet"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Installera program från programbutiken eller genom att dubbelklicka på en fil."
+
+msgid "A new version is available."
+msgstr "En ny version finns tillgänglig."
+
+msgid "Update"
+msgstr "Uppdatera"
+
+msgid "Press Enter to close. "
+msgstr "Tryck på Enter för att stänga. "

@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ko\n"
+
+msgid "Desktop"
+msgstr "바탕 화면"
+
+msgid "Search the web or your apps"
+msgstr "웹 또는 앱 검색"
+
+msgid "Two tabs side by side"
+msgstr "탭 두 개 나란히 보기"
+
+msgid "Floating window"
+msgstr "떠 있는 창"
+
+msgid "Window"
+msgstr "창"
+
+msgid "No open tabs"
+msgstr "열린 탭 없음"
+
+msgid "First click the two tabs you want side by side."
+msgstr "먼저 나란히 볼 탭 두 개를 클릭하세요."
+
+msgid "Welcome to WE OS"
+msgstr "WE OS에 오신 것을 환영합니다"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "탭은 위에, 주소 표시줄은 그 아래에 있습니다."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: 다음 탭"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: 이전 탭"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: 탭 닫기"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: 주소 표시줄에 입력"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "스토어에서 앱을 설치하거나 파일을 두 번 클릭해 설치하세요."
+
+msgid "A new version is available."
+msgstr "새 버전이 있습니다."
+
+msgid "Update"
+msgstr "업데이트"
+
+msgid "Press Enter to close. "
+msgstr "Enter 키를 눌러 닫으세요. "

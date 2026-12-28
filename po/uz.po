@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: uz\n"
+
+msgid "Desktop"
+msgstr "Ish stoli"
+
+msgid "Search the web or your apps"
+msgstr "Vebdan yoki ilovalardan qidiring"
+
+msgid "Two tabs side by side"
+msgstr "Yonma-yon ikkita varaq"
+
+msgid "Floating window"
+msgstr "Suzuvchi oyna"
+
+msgid "Window"
+msgstr "Oyna"
+
+msgid "No open tabs"
+msgstr "Ochiq varaqlar yoʻq"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Avval yonma-yon qoʻymoqchi boʻlgan ikkita varaqni bosing."
+
+msgid "Welcome to WE OS"
+msgstr "WE OS ga xush kelibsiz"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Varaqlar tepada, manzil qatori esa ularning ostida."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: keyingi varaq"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: oldingi varaq"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: varaqni yopish"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: manzil qatoriga yozish"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Ilovalarni doʻkondan yoki faylni ikki marta bosib oʻrnating."
+
+msgid "A new version is available."
+msgstr "Yangi versiya mavjud."
+
+msgid "Update"
+msgstr "Yangilash"
+
+msgid "Press Enter to close. "
+msgstr "Yopish uchun Enter tugmasini bosing. "

@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: th\n"
+
+msgid "Desktop"
+msgstr "เดสก์ท็อป"
+
+msgid "Search the web or your apps"
+msgstr "ค้นหาบนเว็บหรือในแอป"
+
+msgid "Two tabs side by side"
+msgstr "สองแท็บเคียงข้างกัน"
+
+msgid "Floating window"
+msgstr "หน้าต่างลอย"
+
+msgid "Window"
+msgstr "หน้าต่าง"
+
+msgid "No open tabs"
+msgstr "ไม่มีแท็บที่เปิดอยู่"
+
+msgid "First click the two tabs you want side by side."
+msgstr "คลิกสองแท็บที่ต้องการวางเคียงกันก่อน"
+
+msgid "Welcome to WE OS"
+msgstr "ยินดีต้อนรับสู่ WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "แท็บอยู่ด้านบน และแถบที่อยู่อยู่ด้านล่าง"
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: แท็บถัดไป"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: แท็บก่อนหน้า"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: ปิดแท็บ"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: พิมพ์ในแถบที่อยู่"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "ติดตั้งแอปจากร้านซอฟต์แวร์หรือดับเบิลคลิกที่ไฟล์"
+
+msgid "A new version is available."
+msgstr "มีเวอร์ชันใหม่"
+
+msgid "Update"
+msgstr "อัปเดต"
+
+msgid "Press Enter to close. "
+msgstr "กด Enter เพื่อปิด "

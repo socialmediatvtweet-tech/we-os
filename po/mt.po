@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: mt\n"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Search the web or your apps"
+msgstr "Fittex fuq il-web jew fl-apps tiegħek"
+
+msgid "Two tabs side by side"
+msgstr "Żewġ tabs ħdejn xulxin"
+
+msgid "Floating window"
+msgstr "Tieqa f'wiċċ l-oħrajn"
+
+msgid "Window"
+msgstr "Tieqa"
+
+msgid "No open tabs"
+msgstr "M'hemmx tabs miftuħa"
+
+msgid "First click the two tabs you want side by side."
+msgstr "L-ewwel ikklikkja fuq iż-żewġ tabs li tridhom ħdejn xulxin."
+
+msgid "Welcome to WE OS"
+msgstr "Merħba f'WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "It-tabs jinsabu fuq, bil-bar tal-indirizz taħthom."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: it-tab li jmiss"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: it-tab ta' qabel"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: agħlaq it-tab"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: ikteb fil-bar tal-indirizz"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Installa l-apps mill-ħanut jew billi tikklikkja darbtejn fuq fajl."
+
+msgid "A new version is available."
+msgstr "Hemm verżjoni ġdida disponibbli."
+
+msgid "Update"
+msgstr "Aġġorna"
+
+msgid "Press Enter to close. "
+msgstr "Agħfas Enter biex tagħlaq. "

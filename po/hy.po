@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: hy\n"
+
+msgid "Desktop"
+msgstr "Աշխատասեղան"
+
+msgid "Search the web or your apps"
+msgstr "Որոնեք համացանցում կամ ձեր հավելվածներում"
+
+msgid "Two tabs side by side"
+msgstr "Երկու ներդիր կողք կողքի"
+
+msgid "Floating window"
+msgstr "Լողացող պատուհան"
+
+msgid "Window"
+msgstr "Պատուհան"
+
+msgid "No open tabs"
+msgstr "Բաց ներդիրներ չկան"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Նախ սեղմեք այն երկու ներդիրները, որոնք ուզում եք կողք կողքի։"
+
+msgid "Welcome to WE OS"
+msgstr "Բարի գալուստ WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Ներդիրները վերևում են, իսկ հասցեի տողը՝ դրանց տակ։"
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: հաջորդ ներդիր"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: նախորդ ներդիր"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: փակել ներդիրը"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: գրել հասցեի տողում"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Տեղադրեք հավելվածներ խանութից կամ ֆայլի վրա կրկնակի սեղմելով։"
+
+msgid "A new version is available."
+msgstr "Հասանելի է նոր տարբերակ։"
+
+msgid "Update"
+msgstr "Թարմացնել"
+
+msgid "Press Enter to close. "
+msgstr "Փակելու համար սեղմեք Enter։ "

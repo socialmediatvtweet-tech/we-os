@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: et\n"
+
+msgid "Desktop"
+msgstr "Töölaud"
+
+msgid "Search the web or your apps"
+msgstr "Otsi veebist või rakendustest"
+
+msgid "Two tabs side by side"
+msgstr "Kaks kaarti kõrvuti"
+
+msgid "Floating window"
+msgstr "Hõljuv aken"
+
+msgid "Window"
+msgstr "Aken"
+
+msgid "No open tabs"
+msgstr "Avatud kaarte pole"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Klõpsa esmalt kahel kaardil, mida soovid kõrvuti näha."
+
+msgid "Welcome to WE OS"
+msgstr "Tere tulemast WE OS-i"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Kaardid on üleval ja nende all on aadressiriba."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: järgmine kaart"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: eelmine kaart"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: sulge kaart"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: kirjuta aadressiribale"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Paigalda rakendusi tarkvarapoest või topeltklõpsuga failil."
+
+msgid "A new version is available."
+msgstr "Saadaval on uus versioon."
+
+msgid "Update"
+msgstr "Uuenda"
+
+msgid "Press Enter to close. "
+msgstr "Sulgemiseks vajuta Enter. "

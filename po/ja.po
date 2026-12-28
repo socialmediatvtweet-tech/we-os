@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ja\n"
+
+msgid "Desktop"
+msgstr "デスクトップ"
+
+msgid "Search the web or your apps"
+msgstr "ウェブやアプリを検索"
+
+msgid "Two tabs side by side"
+msgstr "2つのタブを並べて表示"
+
+msgid "Floating window"
+msgstr "フローティングウィンドウ"
+
+msgid "Window"
+msgstr "ウィンドウ"
+
+msgid "No open tabs"
+msgstr "開いているタブはありません"
+
+msgid "First click the two tabs you want side by side."
+msgstr "まず、並べて表示したい2つのタブをクリックしてください。"
+
+msgid "Welcome to WE OS"
+msgstr "WE OS へようこそ"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "上にタブ、その下にアドレスバーがあります。"
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: 次のタブ"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: 前のタブ"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: タブを閉じる"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: アドレスバーに入力"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "アプリはストアから、またはファイルをダブルクリックしてインストールします。"
+
+msgid "A new version is available."
+msgstr "新しいバージョンがあります。"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Press Enter to close. "
+msgstr "Enter キーで閉じます。"

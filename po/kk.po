@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: kk\n"
+
+msgid "Desktop"
+msgstr "Жұмыс үстелі"
+
+msgid "Search the web or your apps"
+msgstr "Вебтен немесе қолданбалардан іздеу"
+
+msgid "Two tabs side by side"
+msgstr "Екі қойынды қатар"
+
+msgid "Floating window"
+msgstr "Қалқымалы терезе"
+
+msgid "Window"
+msgstr "Терезе"
+
+msgid "No open tabs"
+msgstr "Ашық қойындылар жоқ"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Алдымен қатар қойғыңыз келетін екі қойындыны басыңыз."
+
+msgid "Welcome to WE OS"
+msgstr "WE OS жүйесіне қош келдіңіз"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Қойындылар жоғарыда, ал астында мекенжай жолағы."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: келесі қойынды"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: алдыңғы қойынды"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: қойындыны жабу"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: мекенжай жолағына теру"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Қолданбаларды дүкеннен немесе файлды екі рет басу арқылы орнатыңыз."
+
+msgid "A new version is available."
+msgstr "Жаңа нұсқа қолжетімді."
+
+msgid "Update"
+msgstr "Жаңарту"
+
+msgid "Press Enter to close. "
+msgstr "Жабу үшін Enter пернесін басыңыз. "

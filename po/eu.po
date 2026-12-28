@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: eu\n"
+
+msgid "Desktop"
+msgstr "Mahaigaina"
+
+msgid "Search the web or your apps"
+msgstr "Bilatu webean edo zure aplikazioetan"
+
+msgid "Two tabs side by side"
+msgstr "Bi fitxa alboz albo"
+
+msgid "Floating window"
+msgstr "Leiho mugikorra"
+
+msgid "Window"
+msgstr "Leihoa"
+
+msgid "No open tabs"
+msgstr "Ez dago fitxarik irekita"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Lehenik, egin klik alboz albo nahi dituzun bi fitxetan."
+
+msgid "Welcome to WE OS"
+msgstr "Ongi etorri WE OS sistemara"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Fitxak goian daude, eta helbide-barra haien azpian."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: hurrengo fitxa"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: aurreko fitxa"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: itxi fitxa"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: idatzi helbide-barran"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instalatu aplikazioak dendatik edo fitxategi batean klik bikoitza eginda."
+
+msgid "A new version is available."
+msgstr "Bertsio berri bat eskuragarri dago."
+
+msgid "Update"
+msgstr "Eguneratu"
+
+msgid "Press Enter to close. "
+msgstr "Sakatu Sartu ixteko. "

@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: \n"
+
+msgid "Desktop"
+msgstr ""
+
+msgid "Search the web or your apps"
+msgstr ""
+
+msgid "Two tabs side by side"
+msgstr ""
+
+msgid "Floating window"
+msgstr ""
+
+msgid "Window"
+msgstr ""
+
+msgid "No open tabs"
+msgstr ""
+
+msgid "First click the two tabs you want side by side."
+msgstr ""
+
+msgid "Welcome to WE OS"
+msgstr ""
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr ""
+
+msgid "Ctrl+Tab: next tab"
+msgstr ""
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr ""
+
+msgid "Super+W: close tab"
+msgstr ""
+
+msgid "Super+K: type in the address bar"
+msgstr ""
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr ""
+
+msgid "A new version is available."
+msgstr ""
+
+msgid "Update"
+msgstr ""
+
+msgid "Press Enter to close. "
+msgstr ""

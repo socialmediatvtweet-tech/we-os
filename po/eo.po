@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: eo\n"
+
+msgid "Desktop"
+msgstr "Labortablo"
+
+msgid "Search the web or your apps"
+msgstr "Serĉu en la reto aŭ en viaj aplikaĵoj"
+
+msgid "Two tabs side by side"
+msgstr "Du langetoj flank-al-flanke"
+
+msgid "Floating window"
+msgstr "Ŝveba fenestro"
+
+msgid "Window"
+msgstr "Fenestro"
+
+msgid "No open tabs"
+msgstr "Neniuj malfermitaj langetoj"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Unue alklaku la du langetojn, kiujn vi volas flank-al-flanke."
+
+msgid "Welcome to WE OS"
+msgstr "Bonvenon al WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "La langetoj estas supre, kun la adresbreto sube."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: sekva langeto"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: antaŭa langeto"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: fermi langeton"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: tajpi en la adresbreto"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instalu aplikaĵojn el la vendejo aŭ per duobla alklako sur dosiero."
+
+msgid "A new version is available."
+msgstr "Nova versio disponeblas."
+
+msgid "Update"
+msgstr "Ĝisdatigi"
+
+msgid "Press Enter to close. "
+msgstr "Premu Enen por fermi. "

@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ms\n"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Search the web or your apps"
+msgstr "Cari di web atau dalam aplikasi"
+
+msgid "Two tabs side by side"
+msgstr "Dua tab bersebelahan"
+
+msgid "Floating window"
+msgstr "Tetingkap terapung"
+
+msgid "Window"
+msgstr "Tetingkap"
+
+msgid "No open tabs"
+msgstr "Tiada tab dibuka"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Klik dahulu dua tab yang anda mahu letakkan bersebelahan."
+
+msgid "Welcome to WE OS"
+msgstr "Selamat datang ke WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Tab berada di atas, dengan bar alamat di bawahnya."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: tab seterusnya"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: tab sebelumnya"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: tutup tab"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: taip di bar alamat"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Pasang aplikasi dari kedai perisian atau dengan dwiklik pada fail."
+
+msgid "A new version is available."
+msgstr "Versi baharu tersedia."
+
+msgid "Update"
+msgstr "Kemas kini"
+
+msgid "Press Enter to close. "
+msgstr "Tekan Enter untuk menutup. "

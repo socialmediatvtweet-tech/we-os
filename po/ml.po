@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ml\n"
+
+msgid "Desktop"
+msgstr "ഡെസ്ക്ടോപ്പ്"
+
+msgid "Search the web or your apps"
+msgstr "വെബിലോ ആപ്പുകളിലോ തിരയുക"
+
+msgid "Two tabs side by side"
+msgstr "രണ്ട് ടാബുകൾ അടുത്തടുത്ത്"
+
+msgid "Floating window"
+msgstr "ഒഴുകുന്ന ജാലകം"
+
+msgid "Window"
+msgstr "ജാലകം"
+
+msgid "No open tabs"
+msgstr "തുറന്ന ടാബുകളില്ല"
+
+msgid "First click the two tabs you want side by side."
+msgstr "അടുത്തടുത്ത് വേണ്ട രണ്ട് ടാബുകളിൽ ആദ്യം ക്ലിക്ക് ചെയ്യുക."
+
+msgid "Welcome to WE OS"
+msgstr "WE OS-ലേക്ക് സ്വാഗതം"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "ടാബുകൾ മുകളിലും അവയ്ക്ക് താഴെ വിലാസ ബാറും."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: അടുത്ത ടാബ്"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: മുമ്പത്തെ ടാബ്"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: ടാബ് അടയ്ക്കുക"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: വിലാസ ബാറിൽ ടൈപ്പ് ചെയ്യുക"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "സ്റ്റോറിൽ നിന്നോ ഫയലിൽ ഇരട്ട ക്ലിക്ക് ചെയ്തോ ആപ്പുകൾ ഇൻസ്റ്റാൾ ചെയ്യുക."
+
+msgid "A new version is available."
+msgstr "പുതിയ പതിപ്പ് ലഭ്യമാണ്."
+
+msgid "Update"
+msgstr "പുതുക്കുക"
+
+msgid "Press Enter to close. "
+msgstr "അടയ്ക്കാൻ Enter അമർത്തുക. "

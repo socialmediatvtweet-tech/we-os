@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: lv\n"
+
+msgid "Desktop"
+msgstr "Darbvirsma"
+
+msgid "Search the web or your apps"
+msgstr "Meklējiet tīmeklī vai lietotnēs"
+
+msgid "Two tabs side by side"
+msgstr "Divas cilnes blakus"
+
+msgid "Floating window"
+msgstr "Peldošs logs"
+
+msgid "Window"
+msgstr "Logs"
+
+msgid "No open tabs"
+msgstr "Nav atvērtu ciļņu"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Vispirms noklikšķiniet uz divām cilnēm, kuras vēlaties blakus."
+
+msgid "Welcome to WE OS"
+msgstr "Laipni lūdzam WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Cilnes ir augšā, un zem tām ir adreses josla."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: nākamā cilne"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: iepriekšējā cilne"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: aizvērt cilni"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: rakstīt adreses joslā"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instalējiet lietotnes no veikala vai ar dubultklikšķi uz faila."
+
+msgid "A new version is available."
+msgstr "Ir pieejama jauna versija."
+
+msgid "Update"
+msgstr "Atjaunināt"
+
+msgid "Press Enter to close. "
+msgstr "Nospiediet Enter, lai aizvērtu. "

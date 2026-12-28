@@ -86,3 +86,10 @@ Do te doby (a v live rezimu) se weby otviraji ve Firefoxu.
 ## Zkratky
 Ctrl+Tab dalsi karta, Ctrl+Shift+Tab predchozi, Super+W zavrit, Super+K adresni radek.
 Ctrl+Tab plati pro karty systemu, v aplikacich uz ho nepouzijes.
+
+## Jazyky a preklady
+Jazyk se vybira v instalatoru nebo v Nastaveni > System > Region a jazyk.
+Preklady WE OS: 70 jazyku + anglictina (seznam ve slozce `po/`). Texty jsou ve slozce `po/` (vzor `we-os.pot`). Novy jazyk: zkopiruj vzor
+jako `po/xx.po` (xx = kod jazyka) a dopln radky `msgstr`. Bez prekladu se ukaze anglictina.
+Slozku `po/` lze pripojit na Weblate (hosted.weblate.org, pro open source
+projekty byva zdarma po schvaleni).

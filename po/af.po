@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: af\n"
+
+msgid "Desktop"
+msgstr "Werkskerm"
+
+msgid "Search the web or your apps"
+msgstr "Soek op die web of in jou toepassings"
+
+msgid "Two tabs side by side"
+msgstr "Twee oortjies langs mekaar"
+
+msgid "Floating window"
+msgstr "Swewende venster"
+
+msgid "Window"
+msgstr "Venster"
+
+msgid "No open tabs"
+msgstr "Geen oop oortjies nie"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Klik eers op die twee oortjies wat jy langs mekaar wil hê."
+
+msgid "Welcome to WE OS"
+msgstr "Welkom by WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Die oortjies is bo, met die adresbalk daaronder."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: volgende oortjie"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: vorige oortjie"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: sluit oortjie"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: tik in die adresbalk"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Installeer toepassings uit die sagtewarewinkel of deur op 'n lêer te dubbelklik."
+
+msgid "A new version is available."
+msgstr "'n Nuwe weergawe is beskikbaar."
+
+msgid "Update"
+msgstr "Dateer op"
+
+msgid "Press Enter to close. "
+msgstr "Druk Enter om toe te maak. "

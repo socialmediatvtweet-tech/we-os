@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: bn\n"
+
+msgid "Desktop"
+msgstr "ডেস্কটপ"
+
+msgid "Search the web or your apps"
+msgstr "ওয়েবে বা অ্যাপে খুঁজুন"
+
+msgid "Two tabs side by side"
+msgstr "পাশাপাশি দুটি ট্যাব"
+
+msgid "Floating window"
+msgstr "ভাসমান উইন্ডো"
+
+msgid "Window"
+msgstr "উইন্ডো"
+
+msgid "No open tabs"
+msgstr "কোনো ট্যাব খোলা নেই"
+
+msgid "First click the two tabs you want side by side."
+msgstr "যে দুটি ট্যাব পাশাপাশি চান, আগে সেগুলোতে ক্লিক করুন।"
+
+msgid "Welcome to WE OS"
+msgstr "WE OS-এ স্বাগতম"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "ট্যাবগুলো উপরে, তার নিচে ঠিকানা বার।"
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: পরের ট্যাব"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: আগের ট্যাব"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: ট্যাব বন্ধ করুন"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: ঠিকানা বারে লিখুন"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "সফটওয়্যার স্টোর থেকে বা ফাইলে ডাবল-ক্লিক করে অ্যাপ ইনস্টল করুন।"
+
+msgid "A new version is available."
+msgstr "নতুন সংস্করণ পাওয়া যাচ্ছে।"
+
+msgid "Update"
+msgstr "আপডেট করুন"
+
+msgid "Press Enter to close. "
+msgstr "বন্ধ করতে Enter চাপুন। "

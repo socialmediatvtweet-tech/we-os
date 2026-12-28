@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: es\n"
+
+msgid "Desktop"
+msgstr "Escritorio"
+
+msgid "Search the web or your apps"
+msgstr "Busca en la web o en tus aplicaciones"
+
+msgid "Two tabs side by side"
+msgstr "Dos pestañas una al lado de otra"
+
+msgid "Floating window"
+msgstr "Ventana flotante"
+
+msgid "Window"
+msgstr "Ventana"
+
+msgid "No open tabs"
+msgstr "No hay pestañas abiertas"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Primero haz clic en las dos pestañas que quieres ver una al lado de otra."
+
+msgid "Welcome to WE OS"
+msgstr "Te damos la bienvenida a WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Las pestañas están arriba, con la barra de direcciones debajo."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: pestaña siguiente"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Mayús+Tab: pestaña anterior"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: cerrar pestaña"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: escribir en la barra de direcciones"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instala aplicaciones desde la tienda o haciendo doble clic en un archivo."
+
+msgid "A new version is available."
+msgstr "Hay una nueva versión disponible."
+
+msgid "Update"
+msgstr "Actualizar"
+
+msgid "Press Enter to close. "
+msgstr "Pulsa Intro para cerrar. "

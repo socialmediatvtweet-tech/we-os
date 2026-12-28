@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: fa\n"
+
+msgid "Desktop"
+msgstr "میز کار"
+
+msgid "Search the web or your apps"
+msgstr "جست‌وجو در وب یا برنامه‌ها"
+
+msgid "Two tabs side by side"
+msgstr "دو زبانه کنار هم"
+
+msgid "Floating window"
+msgstr "پنجرهٔ شناور"
+
+msgid "Window"
+msgstr "پنجره"
+
+msgid "No open tabs"
+msgstr "هیچ زبانه‌ای باز نیست"
+
+msgid "First click the two tabs you want side by side."
+msgstr "ابتدا روی دو زبانه‌ای که می‌خواهید کنار هم باشند کلیک کنید."
+
+msgid "Welcome to WE OS"
+msgstr "به WE OS خوش آمدید"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "زبانه‌ها بالا هستند و نوار نشانی زیر آن‌هاست."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: زبانهٔ بعدی"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: زبانهٔ قبلی"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: بستن زبانه"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: نوشتن در نوار نشانی"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "برنامه‌ها را از فروشگاه نرم‌افزار یا با دوبار کلیک روی پرونده نصب کنید."
+
+msgid "A new version is available."
+msgstr "نسخهٔ جدیدی موجود است."
+
+msgid "Update"
+msgstr "به‌روزرسانی"
+
+msgid "Press Enter to close. "
+msgstr "برای بستن Enter را بزنید. "

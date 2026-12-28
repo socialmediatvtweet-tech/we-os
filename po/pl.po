@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: pl\n"
+
+msgid "Desktop"
+msgstr "Pulpit"
+
+msgid "Search the web or your apps"
+msgstr "Szukaj w sieci lub w aplikacjach"
+
+msgid "Two tabs side by side"
+msgstr "Dwie karty obok siebie"
+
+msgid "Floating window"
+msgstr "Pływające okno"
+
+msgid "Window"
+msgstr "Okno"
+
+msgid "No open tabs"
+msgstr "Brak otwartych kart"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Najpierw kliknij dwie karty, które chcesz mieć obok siebie."
+
+msgid "Welcome to WE OS"
+msgstr "Witaj w WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Karty są na górze, a pod nimi pasek adresu."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: następna karta"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: poprzednia karta"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: zamknij kartę"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: pisz w pasku adresu"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Aplikacje instalujesz ze sklepu lub dwukrotnym kliknięciem pliku."
+
+msgid "A new version is available."
+msgstr "Dostępna jest nowa wersja."
+
+msgid "Update"
+msgstr "Aktualizuj"
+
+msgid "Press Enter to close. "
+msgstr "Naciśnij Enter, aby zamknąć. "

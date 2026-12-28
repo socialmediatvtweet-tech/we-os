@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: is\n"
+
+msgid "Desktop"
+msgstr "Skjáborð"
+
+msgid "Search the web or your apps"
+msgstr "Leitaðu á vefnum eða í forritunum þínum"
+
+msgid "Two tabs side by side"
+msgstr "Tveir flipar hlið við hlið"
+
+msgid "Floating window"
+msgstr "Fljótandi gluggi"
+
+msgid "Window"
+msgstr "Gluggi"
+
+msgid "No open tabs"
+msgstr "Engir opnir flipar"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Smelltu fyrst á flipana tvo sem þú vilt hafa hlið við hlið."
+
+msgid "Welcome to WE OS"
+msgstr "Velkomin í WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Fliparnir eru efst og veffangastikan fyrir neðan."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: næsti flipi"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: fyrri flipi"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: loka flipa"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: skrifa í veffangastikuna"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Settu upp forrit úr hugbúnaðarversluninni eða með því að tvísmella á skrá."
+
+msgid "A new version is available."
+msgstr "Ný útgáfa er í boði."
+
+msgid "Update"
+msgstr "Uppfæra"
+
+msgid "Press Enter to close. "
+msgstr "Ýttu á Enter til að loka. "

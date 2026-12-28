@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: tr\n"
+
+msgid "Desktop"
+msgstr "Masaüstü"
+
+msgid "Search the web or your apps"
+msgstr "Web’de veya uygulamalarınızda arayın"
+
+msgid "Two tabs side by side"
+msgstr "Yan yana iki sekme"
+
+msgid "Floating window"
+msgstr "Yüzen pencere"
+
+msgid "Window"
+msgstr "Pencere"
+
+msgid "No open tabs"
+msgstr "Açık sekme yok"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Önce yan yana istediğiniz iki sekmeye tıklayın."
+
+msgid "Welcome to WE OS"
+msgstr "WE OS’e hoş geldiniz"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Sekmeler üstte, adres çubuğu altlarında."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: sonraki sekme"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: önceki sekme"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: sekmeyi kapat"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: adres çubuğuna yaz"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Uygulamaları mağazadan veya bir dosyaya çift tıklayarak kurun."
+
+msgid "A new version is available."
+msgstr "Yeni bir sürüm var."
+
+msgid "Update"
+msgstr "Güncelle"
+
+msgid "Press Enter to close. "
+msgstr "Kapatmak için Enter’a basın. "

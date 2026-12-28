@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ca\n"
+
+msgid "Desktop"
+msgstr "Escriptori"
+
+msgid "Search the web or your apps"
+msgstr "Cerqueu al web o a les aplicacions"
+
+msgid "Two tabs side by side"
+msgstr "Dues pestanyes de costat"
+
+msgid "Floating window"
+msgstr "Finestra flotant"
+
+msgid "Window"
+msgstr "Finestra"
+
+msgid "No open tabs"
+msgstr "No hi ha pestanyes obertes"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Primer feu clic a les dues pestanyes que voleu veure de costat."
+
+msgid "Welcome to WE OS"
+msgstr "Us donem la benvinguda a WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Les pestanyes són a dalt, amb la barra d’adreces a sota."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: pestanya següent"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: pestanya anterior"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: tanca la pestanya"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: escriu a la barra d’adreces"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instal·leu aplicacions des de la botiga o fent doble clic en un fitxer."
+
+msgid "A new version is available."
+msgstr "Hi ha una versió nova disponible."
+
+msgid "Update"
+msgstr "Actualitza"
+
+msgid "Press Enter to close. "
+msgstr "Premeu Retorn per tancar. "

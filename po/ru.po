@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ru\n"
+
+msgid "Desktop"
+msgstr "Рабочий стол"
+
+msgid "Search the web or your apps"
+msgstr "Поиск в интернете или среди приложений"
+
+msgid "Two tabs side by side"
+msgstr "Две вкладки рядом"
+
+msgid "Floating window"
+msgstr "Плавающее окно"
+
+msgid "Window"
+msgstr "Окно"
+
+msgid "No open tabs"
+msgstr "Нет открытых вкладок"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Сначала щёлкните две вкладки, которые хотите разместить рядом."
+
+msgid "Welcome to WE OS"
+msgstr "Добро пожаловать в WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Вкладки вверху, а под ними адресная строка."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: следующая вкладка"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: предыдущая вкладка"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: закрыть вкладку"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: ввод в адресной строке"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Устанавливайте приложения из магазина или двойным щелчком по файлу."
+
+msgid "A new version is available."
+msgstr "Доступна новая версия."
+
+msgid "Update"
+msgstr "Обновить"
+
+msgid "Press Enter to close. "
+msgstr "Нажмите Enter, чтобы закрыть. "

@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: fi\n"
+
+msgid "Desktop"
+msgstr "Työpöytä"
+
+msgid "Search the web or your apps"
+msgstr "Hae verkosta tai sovelluksistasi"
+
+msgid "Two tabs side by side"
+msgstr "Kaksi välilehteä vierekkäin"
+
+msgid "Floating window"
+msgstr "Kelluva ikkuna"
+
+msgid "Window"
+msgstr "Ikkuna"
+
+msgid "No open tabs"
+msgstr "Ei avoimia välilehtiä"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Napsauta ensin kahta välilehteä, jotka haluat vierekkäin."
+
+msgid "Welcome to WE OS"
+msgstr "Tervetuloa WE OS:ään"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Välilehdet ovat ylhäällä ja osoiterivi niiden alla."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: seuraava välilehti"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: edellinen välilehti"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: sulje välilehti"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: kirjoita osoiteriville"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Asenna sovelluksia sovelluskaupasta tai kaksoisnapsauttamalla tiedostoa."
+
+msgid "A new version is available."
+msgstr "Uusi versio on saatavilla."
+
+msgid "Update"
+msgstr "Päivitä"
+
+msgid "Press Enter to close. "
+msgstr "Sulje painamalla Enter. "

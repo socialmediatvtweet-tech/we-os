@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ar\n"
+
+msgid "Desktop"
+msgstr "سطح المكتب"
+
+msgid "Search the web or your apps"
+msgstr "ابحث في الويب أو في تطبيقاتك"
+
+msgid "Two tabs side by side"
+msgstr "لسانان جنبًا إلى جنب"
+
+msgid "Floating window"
+msgstr "نافذة عائمة"
+
+msgid "Window"
+msgstr "نافذة"
+
+msgid "No open tabs"
+msgstr "لا توجد ألسنة مفتوحة"
+
+msgid "First click the two tabs you want side by side."
+msgstr "انقر أولًا على اللسانين اللذين تريد وضعهما جنبًا إلى جنب."
+
+msgid "Welcome to WE OS"
+msgstr "مرحبًا بك في WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "الألسنة في الأعلى، وتحتها شريط العنوان."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: اللسان التالي"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: اللسان السابق"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: إغلاق اللسان"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: الكتابة في شريط العنوان"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "ثبّت التطبيقات من متجر البرامج أو بالنقر المزدوج على ملف."
+
+msgid "A new version is available."
+msgstr "يتوفر إصدار جديد."
+
+msgid "Update"
+msgstr "تحديث"
+
+msgid "Press Enter to close. "
+msgstr "اضغط Enter للإغلاق. "

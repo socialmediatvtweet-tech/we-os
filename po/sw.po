@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: sw\n"
+
+msgid "Desktop"
+msgstr "Eneo-kazi"
+
+msgid "Search the web or your apps"
+msgstr "Tafuta kwenye wavuti au programu zako"
+
+msgid "Two tabs side by side"
+msgstr "Vichupo viwili kando kwa kando"
+
+msgid "Floating window"
+msgstr "Dirisha linaloelea"
+
+msgid "Window"
+msgstr "Dirisha"
+
+msgid "No open tabs"
+msgstr "Hakuna vichupo vilivyofunguliwa"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Kwanza bofya vichupo viwili unavyotaka kando kwa kando."
+
+msgid "Welcome to WE OS"
+msgstr "Karibu kwenye WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Vichupo viko juu, na upau wa anwani uko chini yake."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: kichupo kinachofuata"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: kichupo kilichotangulia"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: funga kichupo"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: andika kwenye upau wa anwani"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Sakinisha programu kutoka dukani au kwa kubofya faili mara mbili."
+
+msgid "A new version is available."
+msgstr "Toleo jipya linapatikana."
+
+msgid "Update"
+msgstr "Sasisha"
+
+msgid "Press Enter to close. "
+msgstr "Bonyeza Enter ili kufunga. "

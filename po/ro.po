@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ro\n"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Search the web or your apps"
+msgstr "Căutați pe web sau în aplicații"
+
+msgid "Two tabs side by side"
+msgstr "Două file alăturate"
+
+msgid "Floating window"
+msgstr "Fereastră flotantă"
+
+msgid "Window"
+msgstr "Fereastră"
+
+msgid "No open tabs"
+msgstr "Nicio filă deschisă"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Mai întâi faceți clic pe cele două file pe care le doriți alăturate."
+
+msgid "Welcome to WE OS"
+msgstr "Bun venit în WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Filele sunt sus, iar bara de adrese dedesubt."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: fila următoare"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: fila anterioară"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: închide fila"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: scrie în bara de adrese"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instalați aplicații din magazin sau cu dublu clic pe un fișier."
+
+msgid "A new version is available."
+msgstr "Este disponibilă o versiune nouă."
+
+msgid "Update"
+msgstr "Actualizează"
+
+msgid "Press Enter to close. "
+msgstr "Apăsați Enter pentru a închide. "

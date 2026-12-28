@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: nl\n"
+
+msgid "Desktop"
+msgstr "Bureaublad"
+
+msgid "Search the web or your apps"
+msgstr "Zoek op het web of in je apps"
+
+msgid "Two tabs side by side"
+msgstr "Twee tabbladen naast elkaar"
+
+msgid "Floating window"
+msgstr "Zwevend venster"
+
+msgid "Window"
+msgstr "Venster"
+
+msgid "No open tabs"
+msgstr "Geen open tabbladen"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Klik eerst op de twee tabbladen die je naast elkaar wilt."
+
+msgid "Welcome to WE OS"
+msgstr "Welkom bij WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Tabbladen staan bovenaan, met de adresbalk eronder."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: volgend tabblad"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: vorig tabblad"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: tabblad sluiten"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: typen in de adresbalk"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Installeer apps via de softwarewinkel of door op een bestand te dubbelklikken."
+
+msgid "A new version is available."
+msgstr "Er is een nieuwe versie beschikbaar."
+
+msgid "Update"
+msgstr "Bijwerken"
+
+msgid "Press Enter to close. "
+msgstr "Druk op Enter om te sluiten. "

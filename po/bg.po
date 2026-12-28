@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: bg\n"
+
+msgid "Desktop"
+msgstr "Работен плот"
+
+msgid "Search the web or your apps"
+msgstr "Търсене в мрежата или в приложенията"
+
+msgid "Two tabs side by side"
+msgstr "Два раздела един до друг"
+
+msgid "Floating window"
+msgstr "Плаващ прозорец"
+
+msgid "Window"
+msgstr "Прозорец"
+
+msgid "No open tabs"
+msgstr "Няма отворени раздели"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Първо щракнете върху двата раздела, които искате един до друг."
+
+msgid "Welcome to WE OS"
+msgstr "Добре дошли в WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Разделите са горе, а под тях е адресната лента."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: следващ раздел"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: предишен раздел"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: затваряне на раздела"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: писане в адресната лента"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Инсталирайте приложения от магазина или с двойно щракване върху файл."
+
+msgid "A new version is available."
+msgstr "Налична е нова версия."
+
+msgid "Update"
+msgstr "Обновяване"
+
+msgid "Press Enter to close. "
+msgstr "Натиснете Enter за затваряне. "

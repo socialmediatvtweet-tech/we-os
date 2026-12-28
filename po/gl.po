@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: gl\n"
+
+msgid "Desktop"
+msgstr "Escritorio"
+
+msgid "Search the web or your apps"
+msgstr "Busca na web ou nas túas aplicacións"
+
+msgid "Two tabs side by side"
+msgstr "Dúas lapelas lado a lado"
+
+msgid "Floating window"
+msgstr "Xanela flotante"
+
+msgid "Window"
+msgstr "Xanela"
+
+msgid "No open tabs"
+msgstr "Non hai lapelas abertas"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Primeiro preme nas dúas lapelas que queres lado a lado."
+
+msgid "Welcome to WE OS"
+msgstr "Benvido a WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "As lapelas están arriba, coa barra de enderezos debaixo."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: lapela seguinte"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: lapela anterior"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: pechar lapela"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: escribir na barra de enderezos"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instala aplicacións desde a tenda ou facendo dobre clic nun ficheiro."
+
+msgid "A new version is available."
+msgstr "Hai unha nova versión dispoñible."
+
+msgid "Update"
+msgstr "Actualizar"
+
+msgid "Press Enter to close. "
+msgstr "Preme Intro para pechar. "

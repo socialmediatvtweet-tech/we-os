@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: mr\n"
+
+msgid "Desktop"
+msgstr "डेस्कटॉप"
+
+msgid "Search the web or your apps"
+msgstr "वेबवर किंवा तुमच्या ॲपमध्ये शोधा"
+
+msgid "Two tabs side by side"
+msgstr "दोन टॅब शेजारी शेजारी"
+
+msgid "Floating window"
+msgstr "तरंगती विंडो"
+
+msgid "Window"
+msgstr "विंडो"
+
+msgid "No open tabs"
+msgstr "एकही टॅब उघडा नाही"
+
+msgid "First click the two tabs you want side by side."
+msgstr "आधी शेजारी ठेवायच्या दोन टॅबवर क्लिक करा."
+
+msgid "Welcome to WE OS"
+msgstr "WE OS मध्ये स्वागत आहे"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "टॅब वर आहेत आणि त्याखाली पत्ता पट्टी आहे."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: पुढील टॅब"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: मागील टॅब"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: टॅब बंद करा"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: पत्ता पट्टीत लिहा"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "स्टोअरमधून किंवा फाइलवर डबल-क्लिक करून ॲप इन्स्टॉल करा."
+
+msgid "A new version is available."
+msgstr "नवीन आवृत्ती उपलब्ध आहे."
+
+msgid "Update"
+msgstr "अपडेट करा"
+
+msgid "Press Enter to close. "
+msgstr "बंद करण्यासाठी Enter दाबा. "

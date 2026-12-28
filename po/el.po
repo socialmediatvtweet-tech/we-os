@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: el\n"
+
+msgid "Desktop"
+msgstr "Επιφάνεια εργασίας"
+
+msgid "Search the web or your apps"
+msgstr "Αναζήτηση στον ιστό ή στις εφαρμογές σας"
+
+msgid "Two tabs side by side"
+msgstr "Δύο καρτέλες δίπλα δίπλα"
+
+msgid "Floating window"
+msgstr "Αιωρούμενο παράθυρο"
+
+msgid "Window"
+msgstr "Παράθυρο"
+
+msgid "No open tabs"
+msgstr "Δεν υπάρχουν ανοιχτές καρτέλες"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Κάντε πρώτα κλικ στις δύο καρτέλες που θέλετε δίπλα δίπλα."
+
+msgid "Welcome to WE OS"
+msgstr "Καλώς ήρθατε στο WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Οι καρτέλες είναι επάνω και από κάτω η γραμμή διευθύνσεων."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: επόμενη καρτέλα"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: προηγούμενη καρτέλα"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: κλείσιμο καρτέλας"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: πληκτρολόγηση στη γραμμή διευθύνσεων"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Εγκαταστήστε εφαρμογές από το κατάστημα ή με διπλό κλικ σε ένα αρχείο."
+
+msgid "A new version is available."
+msgstr "Υπάρχει διαθέσιμη νέα έκδοση."
+
+msgid "Update"
+msgstr "Ενημέρωση"
+
+msgid "Press Enter to close. "
+msgstr "Πατήστε Enter για κλείσιμο. "

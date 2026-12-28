@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: sq\n"
+
+msgid "Desktop"
+msgstr "Desktopi"
+
+msgid "Search the web or your apps"
+msgstr "Kërkoni në ueb ose në aplikacione"
+
+msgid "Two tabs side by side"
+msgstr "Dy skeda krah për krah"
+
+msgid "Floating window"
+msgstr "Dritare pluskuese"
+
+msgid "Window"
+msgstr "Dritare"
+
+msgid "No open tabs"
+msgstr "Asnjë skedë e hapur"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Së pari klikoni dy skedat që doni krah për krah."
+
+msgid "Welcome to WE OS"
+msgstr "Mirë se vini në WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Skedat janë lart, me shiritin e adresës poshtë tyre."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: skeda tjetër"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: skeda e mëparshme"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: mbyll skedën"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: shkruaj në shiritin e adresës"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instaloni aplikacione nga dyqani ose duke klikuar dy herë mbi një skedar."
+
+msgid "A new version is available."
+msgstr "Një version i ri është i disponueshëm."
+
+msgid "Update"
+msgstr "Përditëso"
+
+msgid "Press Enter to close. "
+msgstr "Shtypni Enter për ta mbyllur. "

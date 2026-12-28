@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: zh_TW\n"
+
+msgid "Desktop"
+msgstr "桌面"
+
+msgid "Search the web or your apps"
+msgstr "搜尋網頁或應用程式"
+
+msgid "Two tabs side by side"
+msgstr "兩個分頁並排"
+
+msgid "Floating window"
+msgstr "浮動視窗"
+
+msgid "Window"
+msgstr "視窗"
+
+msgid "No open tabs"
+msgstr "沒有開啟的分頁"
+
+msgid "First click the two tabs you want side by side."
+msgstr "請先點選要並排顯示的兩個分頁。"
+
+msgid "Welcome to WE OS"
+msgstr "歡迎使用 WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "分頁在頂端，下方是網址列。"
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: 下一個分頁"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: 上一個分頁"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: 關閉分頁"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: 在網址列輸入"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "從軟體商店安裝應用程式，或按兩下檔案安裝。"
+
+msgid "A new version is available."
+msgstr "有新版本可用。"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Press Enter to close. "
+msgstr "按 Enter 鍵關閉。"

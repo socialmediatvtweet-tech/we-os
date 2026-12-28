@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ta\n"
+
+msgid "Desktop"
+msgstr "முகப்புத்திரை"
+
+msgid "Search the web or your apps"
+msgstr "இணையத்திலோ செயலிகளிலோ தேடுங்கள்"
+
+msgid "Two tabs side by side"
+msgstr "இரண்டு தாவல்கள் அருகருகே"
+
+msgid "Floating window"
+msgstr "மிதக்கும் சாளரம்"
+
+msgid "Window"
+msgstr "சாளரம்"
+
+msgid "No open tabs"
+msgstr "திறந்த தாவல்கள் இல்லை"
+
+msgid "First click the two tabs you want side by side."
+msgstr "அருகருகே வைக்க வேண்டிய இரண்டு தாவல்களை முதலில் சொடுக்கவும்."
+
+msgid "Welcome to WE OS"
+msgstr "WE OS-க்கு வரவேற்கிறோம்"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "தாவல்கள் மேலே உள்ளன, அவற்றின் கீழே முகவரிப் பட்டை."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: அடுத்த தாவல்"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: முந்தைய தாவல்"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: தாவலை மூடு"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: முகவரிப் பட்டையில் தட்டச்சு"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "கடையிலிருந்தோ கோப்பை இருமுறை சொடுக்கியோ செயலிகளை நிறுவுங்கள்."
+
+msgid "A new version is available."
+msgstr "புதிய பதிப்பு உள்ளது."
+
+msgid "Update"
+msgstr "புதுப்பி"
+
+msgid "Press Enter to close. "
+msgstr "மூட Enter அழுத்தவும். "

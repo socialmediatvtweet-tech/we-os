@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: lt\n"
+
+msgid "Desktop"
+msgstr "Darbalaukis"
+
+msgid "Search the web or your apps"
+msgstr "Ieškokite saityne arba programose"
+
+msgid "Two tabs side by side"
+msgstr "Dvi kortelės greta"
+
+msgid "Floating window"
+msgstr "Slankusis langas"
+
+msgid "Window"
+msgstr "Langas"
+
+msgid "No open tabs"
+msgstr "Nėra atvertų kortelių"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Pirmiausia spustelėkite dvi korteles, kurias norite matyti greta."
+
+msgid "Welcome to WE OS"
+msgstr "Sveiki atvykę į WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Kortelės yra viršuje, o po jomis adreso juosta."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: kita kortelė"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: ankstesnė kortelė"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: užverti kortelę"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: rašyti adreso juostoje"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Programas diekite iš parduotuvės arba dukart spustelėdami failą."
+
+msgid "A new version is available."
+msgstr "Yra nauja versija."
+
+msgid "Update"
+msgstr "Atnaujinti"
+
+msgid "Press Enter to close. "
+msgstr "Norėdami užverti, paspauskite Enter. "

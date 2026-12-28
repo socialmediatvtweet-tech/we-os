@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: te\n"
+
+msgid "Desktop"
+msgstr "డెస్క్‌టాప్"
+
+msgid "Search the web or your apps"
+msgstr "వెబ్‌లో లేదా మీ యాప్‌లలో వెతకండి"
+
+msgid "Two tabs side by side"
+msgstr "రెండు ట్యాబ్‌లు పక్కపక్కన"
+
+msgid "Floating window"
+msgstr "తేలే విండో"
+
+msgid "Window"
+msgstr "విండో"
+
+msgid "No open tabs"
+msgstr "తెరిచిన ట్యాబ్‌లు లేవు"
+
+msgid "First click the two tabs you want side by side."
+msgstr "ముందుగా పక్కపక్కన కావలసిన రెండు ట్యాబ్‌లపై క్లిక్ చేయండి."
+
+msgid "Welcome to WE OS"
+msgstr "WE OSకి స్వాగతం"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "ట్యాబ్‌లు పైన, వాటి కింద చిరునామా పట్టీ ఉంటాయి."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: తదుపరి ట్యాబ్"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: మునుపటి ట్యాబ్"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: ట్యాబ్ మూసివేయి"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: చిరునామా పట్టీలో టైప్ చేయి"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "స్టోర్ నుండి లేదా ఫైల్‌పై డబుల్ క్లిక్ చేసి యాప్‌లను ఇన్‌స్టాల్ చేయండి."
+
+msgid "A new version is available."
+msgstr "కొత్త వెర్షన్ అందుబాటులో ఉంది."
+
+msgid "Update"
+msgstr "నవీకరించు"
+
+msgid "Press Enter to close. "
+msgstr "మూయడానికి Enter నొక్కండి. "

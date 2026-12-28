@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: fr\n"
+
+msgid "Desktop"
+msgstr "Bureau"
+
+msgid "Search the web or your apps"
+msgstr "Rechercher sur le Web ou dans vos applications"
+
+msgid "Two tabs side by side"
+msgstr "Deux onglets côte à côte"
+
+msgid "Floating window"
+msgstr "Fenêtre flottante"
+
+msgid "Window"
+msgstr "Fenêtre"
+
+msgid "No open tabs"
+msgstr "Aucun onglet ouvert"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Cliquez d’abord sur les deux onglets à placer côte à côte."
+
+msgid "Welcome to WE OS"
+msgstr "Bienvenue dans WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Les onglets sont en haut, avec la barre d’adresse en dessous."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab : onglet suivant"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Maj+Tab : onglet précédent"
+
+msgid "Super+W: close tab"
+msgstr "Super+W : fermer l’onglet"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K : écrire dans la barre d’adresse"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Installez des applications depuis la logithèque ou en double-cliquant sur un fichier."
+
+msgid "A new version is available."
+msgstr "Une nouvelle version est disponible."
+
+msgid "Update"
+msgstr "Mettre à jour"
+
+msgid "Press Enter to close. "
+msgstr "Appuyez sur Entrée pour fermer. "

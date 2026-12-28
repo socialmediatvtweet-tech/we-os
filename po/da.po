@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: da\n"
+
+msgid "Desktop"
+msgstr "Skrivebord"
+
+msgid "Search the web or your apps"
+msgstr "Søg på nettet eller i dine programmer"
+
+msgid "Two tabs side by side"
+msgstr "To faner side om side"
+
+msgid "Floating window"
+msgstr "Flydende vindue"
+
+msgid "Window"
+msgstr "Vindue"
+
+msgid "No open tabs"
+msgstr "Ingen åbne faner"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Klik først på de to faner, du vil have side om side."
+
+msgid "Welcome to WE OS"
+msgstr "Velkommen til WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Fanerne er øverst med adresselinjen nedenunder."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: næste fane"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: forrige fane"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: luk fane"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: skriv i adresselinjen"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Installer programmer fra softwarebutikken eller ved at dobbeltklikke på en fil."
+
+msgid "A new version is available."
+msgstr "En ny version er tilgængelig."
+
+msgid "Update"
+msgstr "Opdater"
+
+msgid "Press Enter to close. "
+msgstr "Tryk på Enter for at lukke. "

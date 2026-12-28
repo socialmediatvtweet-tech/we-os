@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: az\n"
+
+msgid "Desktop"
+msgstr "İş masası"
+
+msgid "Search the web or your apps"
+msgstr "Vebdə və ya tətbiqlərdə axtarın"
+
+msgid "Two tabs side by side"
+msgstr "Yan-yana iki vərəq"
+
+msgid "Floating window"
+msgstr "Üzən pəncərə"
+
+msgid "Window"
+msgstr "Pəncərə"
+
+msgid "No open tabs"
+msgstr "Açıq vərəq yoxdur"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Əvvəlcə yan-yana istədiyiniz iki vərəqə klikləyin."
+
+msgid "Welcome to WE OS"
+msgstr "WE OS-ə xoş gəlmisiniz"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Vərəqlər yuxarıdadır, ünvan sətri isə onların altındadır."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: növbəti vərəq"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: əvvəlki vərəq"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: vərəqi bağla"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: ünvan sətrinə yaz"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Tətbiqləri mağazadan və ya faylı iki dəfə klikləməklə quraşdırın."
+
+msgid "A new version is available."
+msgstr "Yeni versiya mövcuddur."
+
+msgid "Update"
+msgstr "Yenilə"
+
+msgid "Press Enter to close. "
+msgstr "Bağlamaq üçün Enter düyməsini basın. "

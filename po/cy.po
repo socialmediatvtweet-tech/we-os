@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: cy\n"
+
+msgid "Desktop"
+msgstr "Bwrdd gwaith"
+
+msgid "Search the web or your apps"
+msgstr "Chwiliwch y we neu eich apiau"
+
+msgid "Two tabs side by side"
+msgstr "Dau dab ochr yn ochr"
+
+msgid "Floating window"
+msgstr "Ffenestr arnofiol"
+
+msgid "Window"
+msgstr "Ffenestr"
+
+msgid "No open tabs"
+msgstr "Dim tabiau ar agor"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Yn gyntaf, cliciwch y ddau dab rydych am eu gosod ochr yn ochr."
+
+msgid "Welcome to WE OS"
+msgstr "Croeso i WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Mae'r tabiau ar y brig, a'r bar cyfeiriad oddi tanynt."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: tab nesaf"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: tab blaenorol"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: cau tab"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: teipio yn y bar cyfeiriad"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Gosodwch apiau o'r siop neu drwy glicio ddwywaith ar ffeil."
+
+msgid "A new version is available."
+msgstr "Mae fersiwn newydd ar gael."
+
+msgid "Update"
+msgstr "Diweddaru"
+
+msgid "Press Enter to close. "
+msgstr "Pwyswch Enter i gau. "

@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: pt\n"
+
+msgid "Desktop"
+msgstr "Área de trabalho"
+
+msgid "Search the web or your apps"
+msgstr "Pesquise na Web ou nas aplicações"
+
+msgid "Two tabs side by side"
+msgstr "Dois separadores lado a lado"
+
+msgid "Floating window"
+msgstr "Janela flutuante"
+
+msgid "Window"
+msgstr "Janela"
+
+msgid "No open tabs"
+msgstr "Não há separadores abertos"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Clique primeiro nos dois separadores que quer lado a lado."
+
+msgid "Welcome to WE OS"
+msgstr "Bem-vindo ao WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Os separadores estão no topo, com a barra de endereço por baixo."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: separador seguinte"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: separador anterior"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: fechar separador"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: escrever na barra de endereço"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Instale aplicações a partir da loja ou com um duplo clique num ficheiro."
+
+msgid "A new version is available."
+msgstr "Está disponível uma nova versão."
+
+msgid "Update"
+msgstr "Atualizar"
+
+msgid "Press Enter to close. "
+msgstr "Prima Enter para fechar. "

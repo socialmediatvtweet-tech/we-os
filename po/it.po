@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: it\n"
+
+msgid "Desktop"
+msgstr "Scrivania"
+
+msgid "Search the web or your apps"
+msgstr "Cerca nel Web o tra le applicazioni"
+
+msgid "Two tabs side by side"
+msgstr "Due schede affiancate"
+
+msgid "Floating window"
+msgstr "Finestra mobile"
+
+msgid "Window"
+msgstr "Finestra"
+
+msgid "No open tabs"
+msgstr "Nessuna scheda aperta"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Fai prima clic sulle due schede che vuoi affiancare."
+
+msgid "Welcome to WE OS"
+msgstr "Benvenuto in WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Le schede sono in alto, con la barra degli indirizzi sotto."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: scheda successiva"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Maiusc+Tab: scheda precedente"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: chiudi scheda"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: scrivi nella barra degli indirizzi"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Installa le applicazioni dallo store o con un doppio clic su un file."
+
+msgid "A new version is available."
+msgstr "È disponibile una nuova versione."
+
+msgid "Update"
+msgstr "Aggiorna"
+
+msgid "Press Enter to close. "
+msgstr "Premi Invio per chiudere. "

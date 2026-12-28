@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: uk\n"
+
+msgid "Desktop"
+msgstr "Стільниця"
+
+msgid "Search the web or your apps"
+msgstr "Пошук в інтернеті або серед програм"
+
+msgid "Two tabs side by side"
+msgstr "Дві вкладки поруч"
+
+msgid "Floating window"
+msgstr "Плаваюче вікно"
+
+msgid "Window"
+msgstr "Вікно"
+
+msgid "No open tabs"
+msgstr "Немає відкритих вкладок"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Спочатку клацніть дві вкладки, які хочете розмістити поруч."
+
+msgid "Welcome to WE OS"
+msgstr "Вітаємо у WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Вкладки вгорі, а під ними адресний рядок."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: наступна вкладка"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: попередня вкладка"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: закрити вкладку"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: писати в адресному рядку"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Встановлюйте програми з крамниці або подвійним клацанням на файлі."
+
+msgid "A new version is available."
+msgstr "Доступна нова версія."
+
+msgid "Update"
+msgstr "Оновити"
+
+msgid "Press Enter to close. "
+msgstr "Натисніть Enter, щоб закрити. "

@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ga\n"
+
+msgid "Desktop"
+msgstr "Deasc"
+
+msgid "Search the web or your apps"
+msgstr "Cuardaigh an gréasán nó do chuid aipeanna"
+
+msgid "Two tabs side by side"
+msgstr "Dhá chluaisín taobh le taobh"
+
+msgid "Floating window"
+msgstr "Fuinneog ar snámh"
+
+msgid "Window"
+msgstr "Fuinneog"
+
+msgid "No open tabs"
+msgstr "Níl aon chluaisín oscailte"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Cliceáil ar dtús ar an dá chluaisín ba mhaith leat a chur taobh le taobh."
+
+msgid "Welcome to WE OS"
+msgstr "Fáilte go WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Tá na cluaisíní ag an mbarr agus barra na seoltaí fúthu."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: an chéad chluaisín eile"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: an cluaisín roimhe seo"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: dún an cluaisín"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: clóscríobh i mbarra na seoltaí"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Suiteáil aipeanna ón siopa nó trí dhéchliceáil ar chomhad."
+
+msgid "A new version is available."
+msgstr "Tá leagan nua ar fáil."
+
+msgid "Update"
+msgstr "Nuashonraigh"
+
+msgid "Press Enter to close. "
+msgstr "Brúigh Enter chun dúnadh. "

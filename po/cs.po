@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: cs\n"
+
+msgid "Desktop"
+msgstr "Plocha"
+
+msgid "Search the web or your apps"
+msgstr "Hledej na webu nebo mezi aplikacemi"
+
+msgid "Two tabs side by side"
+msgstr "Dvě karty vedle sebe"
+
+msgid "Floating window"
+msgstr "Plovoucí okno"
+
+msgid "Window"
+msgstr "Okno"
+
+msgid "No open tabs"
+msgstr "Žádné otevřené karty"
+
+msgid "First click the two tabs you want side by side."
+msgstr "Nejdřív klikni na dvě karty, které chceš mít vedle sebe."
+
+msgid "Welcome to WE OS"
+msgstr "Vítej ve WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "Nahoře jsou karty a pod nimi adresní řádek."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: další karta"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: předchozí karta"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: zavřít kartu"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: psát do adresního řádku"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "Programy instaluješ v obchodě nebo dvojklikem na soubor."
+
+msgid "A new version is available."
+msgstr "Je k dispozici nová verze."
+
+msgid "Update"
+msgstr "Aktualizovat"
+
+msgid "Press Enter to close. "
+msgstr "Enter zavře okno. "

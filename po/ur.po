@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ur\n"
+
+msgid "Desktop"
+msgstr "ڈیسک ٹاپ"
+
+msgid "Search the web or your apps"
+msgstr "ویب پر یا اپنی ایپس میں تلاش کریں"
+
+msgid "Two tabs side by side"
+msgstr "دو ٹیب ساتھ ساتھ"
+
+msgid "Floating window"
+msgstr "تیرتی ونڈو"
+
+msgid "Window"
+msgstr "ونڈو"
+
+msgid "No open tabs"
+msgstr "کوئی ٹیب کھلا نہیں"
+
+msgid "First click the two tabs you want side by side."
+msgstr "پہلے ان دو ٹیبز پر کلک کریں جنہیں ساتھ ساتھ رکھنا ہے۔"
+
+msgid "Welcome to WE OS"
+msgstr "WE OS میں خوش آمدید"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "ٹیب اوپر ہیں اور ان کے نیچے ایڈریس بار ہے۔"
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: اگلا ٹیب"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: پچھلا ٹیب"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: ٹیب بند کریں"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: ایڈریس بار میں لکھیں"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "اسٹور سے یا فائل پر ڈبل کلک کر کے ایپس انسٹال کریں۔"
+
+msgid "A new version is available."
+msgstr "نیا ورژن دستیاب ہے۔"
+
+msgid "Update"
+msgstr "اپ ڈیٹ کریں"
+
+msgid "Press Enter to close. "
+msgstr "بند کرنے کے لیے Enter دبائیں۔ "

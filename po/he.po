@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: he\n"
+
+msgid "Desktop"
+msgstr "שולחן העבודה"
+
+msgid "Search the web or your apps"
+msgstr "חיפוש באינטרנט או ביישומים"
+
+msgid "Two tabs side by side"
+msgstr "שתי לשוניות זו לצד זו"
+
+msgid "Floating window"
+msgstr "חלון צף"
+
+msgid "Window"
+msgstr "חלון"
+
+msgid "No open tabs"
+msgstr "אין לשוניות פתוחות"
+
+msgid "First click the two tabs you want side by side."
+msgstr "קודם יש ללחוץ על שתי הלשוניות שרוצים להציב זו לצד זו."
+
+msgid "Welcome to WE OS"
+msgstr "ברוכים הבאים ל־WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "הלשוניות למעלה, ושורת הכתובת מתחתיהן."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: הלשונית הבאה"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: הלשונית הקודמת"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: סגירת לשונית"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: הקלדה בשורת הכתובת"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "אפשר להתקין יישומים מחנות התוכנה או בלחיצה כפולה על קובץ."
+
+msgid "A new version is available."
+msgstr "גרסה חדשה זמינה."
+
+msgid "Update"
+msgstr "עדכון"
+
+msgid "Press Enter to close. "
+msgstr "לחצו Enter לסגירה. "

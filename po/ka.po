@@ -1,0 +1,53 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ka\n"
+
+msgid "Desktop"
+msgstr "სამუშაო მაგიდა"
+
+msgid "Search the web or your apps"
+msgstr "ძებნა ვებში ან აპებში"
+
+msgid "Two tabs side by side"
+msgstr "ორი ჩანართი გვერდიგვერდ"
+
+msgid "Floating window"
+msgstr "მოტივტივე ფანჯარა"
+
+msgid "Window"
+msgstr "ფანჯარა"
+
+msgid "No open tabs"
+msgstr "ღია ჩანართები არ არის"
+
+msgid "First click the two tabs you want side by side."
+msgstr "ჯერ დააწკაპუნეთ ორ ჩანართზე, რომლებიც გვერდიგვერდ გსურთ."
+
+msgid "Welcome to WE OS"
+msgstr "მოგესალმებათ WE OS"
+
+msgid "Tabs are at the top, with the address bar below."
+msgstr "ჩანართები ზემოთაა, მათ ქვემოთ კი მისამართის ზოლი."
+
+msgid "Ctrl+Tab: next tab"
+msgstr "Ctrl+Tab: შემდეგი ჩანართი"
+
+msgid "Ctrl+Shift+Tab: previous tab"
+msgstr "Ctrl+Shift+Tab: წინა ჩანართი"
+
+msgid "Super+W: close tab"
+msgstr "Super+W: ჩანართის დახურვა"
+
+msgid "Super+K: type in the address bar"
+msgstr "Super+K: მისამართის ზოლში აკრეფა"
+
+msgid "Install apps from the software store or by double-clicking a file."
+msgstr "დააყენეთ აპები მაღაზიიდან ან ფაილზე ორჯერ დაწკაპუნებით."
+
+msgid "A new version is available."
+msgstr "ხელმისაწვდომია ახალი ვერსია."
+
+msgid "Update"
+msgstr "განახლება"
+
+msgid "Press Enter to close. "
+msgstr "დასახურად დააჭირეთ Enter-ს. "
