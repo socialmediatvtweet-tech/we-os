@@ -29,4 +29,10 @@ find config/bootloaders -type f -name 'splash*.svg*' | while read -r f; do
 done
 find config/bootloaders -type f -name 'splash*.png' -exec cp config/includes.chroot/usr/share/backgrounds/we/we.png {} \;
 
+command -v msgfmt >/dev/null || apt-get install -y gettext
+for f in po/*.po; do
+  l=$(basename "$f" .po); d=config/includes.chroot/usr/share/locale/$l/LC_MESSAGES
+  mkdir -p "$d" && msgfmt "$f" -o "$d/we-os.mo"
+done
+
 lb build
