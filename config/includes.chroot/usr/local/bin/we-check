@@ -1,0 +1,23 @@
+#!/bin/sh
+export TEXTDOMAIN=we-os
+_() { gettext "$1"; }
+# Hlida nove zmeny v repozitari a nabidne aktualizaci.
+grep -q 'boot=live' /proc/cmdline && exit 0
+. /etc/we-update.conf
+[ -n "$REPO" ] || exit 0
+seen="$HOME/.config/we-version"
+mkdir -p "$HOME/.config"
+sleep 60
+while true; do
+  new=$(curl -fsSL -H 'Accept: application/vnd.github.sha' "https://api.github.com/repos/$REPO/commits/HEAD")
+  if [ -n "$new" ]; then
+    done_=$(cat /var/lib/we-version 2>/dev/null)
+    [ -f "$seen" ] || echo "$new" > "$seen"
+    if [ "$new" != "$done_" ] && [ "$new" != "$(cat "$seen")" ]; then
+      echo "$new" > "$seen"
+      a=$(notify-send -u critical -A go="$(_ 'Update')" "WE OS" "$(_ 'A new version is available.')")
+      [ "$a" = go ] && kgx -- sh -c "/usr/local/bin/we-update; read -p 'Enter zavře okno. ' x"
+    fi
+  fi
+  sleep 3600
+done

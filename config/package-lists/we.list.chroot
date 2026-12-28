@@ -49,3 +49,17 @@ curl
 ca-certificates
 # uvitaci okno
 zenity
+# jazyky
+gettext
+locales-all
+task-slovak-desktop
+task-german-desktop
+task-polish-desktop
+task-english
+task-french-desktop
+task-spanish-desktop
+task-italian-desktop
+task-ukrainian-desktop
+fonts-noto-core
+fonts-noto-cjk
+fonts-noto-color-emoji

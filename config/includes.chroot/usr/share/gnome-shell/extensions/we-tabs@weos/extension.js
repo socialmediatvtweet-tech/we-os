@@ -5,7 +5,7 @@ import GLib from 'gi://GLib';
 import Meta from 'gi://Meta';
 import Shell from 'gi://Shell';
 import St from 'gi://St';
-import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
+import {Extension, gettext as _} from 'resource:///org/gnome/shell/extensions/extension.js';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 
 const DESKTOP_APPS = [
@@ -35,6 +35,15 @@ export default class WeTabs extends Extension {
         this._cardsView = null;
         Main.overview.toggle = () => (this._cardsView ? this._closeCards() : this._openCards());
 
+        // gesto tremi prsty nahoru a levy horni roh: nas prehled
+        this._overviewSwipe = Main.overview._swipeTracker;
+        if (this._overviewSwipe)
+            this._overviewSwipe.enabled = false;
+        this._swipeY = 0;
+        this._interface = new Gio.Settings({schema_id: 'org.gnome.desktop.interface'});
+        this._oldCorners = this._interface.get_boolean('enable-hot-corners');
+        this._interface.set_boolean('enable-hot-corners', false);
+
         this._buildBar();
         this._buildDesktop();
         this._hidePanel();
@@ -58,6 +67,14 @@ export default class WeTabs extends Extension {
         this._shortcut('<Super>k', () => this._grabEntry());
         on(global.display, 'accelerator-activated', (_d, action) => this._keys.get(action)?.());
 
+        on(global.stage, 'captured-event', (_a, e) => this._onSwipe(e));
+        this._corner = new Clutter.Actor({reactive: true, width: 3, height: 3});
+        this._corner.connect('enter-event', () => {
+            Main.overview.toggle();
+            return Clutter.EVENT_PROPAGATE;
+        });
+        Main.layoutManager.addTopChrome(this._corner);
+
         global.get_window_actors().forEach(a => this._add(a.meta_window));
         this._place();
         this._refresh();
@@ -66,6 +83,13 @@ export default class WeTabs extends Extension {
     disable() {
         this._closeCards();
         delete Main.overview.toggle;
+        if (this._overviewSwipe)
+            this._overviewSwipe.enabled = true;
+        this._interface.set_boolean('enable-hot-corners', this._oldCorners);
+        this._interface = this._overviewSwipe = null;
+        Main.layoutManager.removeChrome(this._corner);
+        this._corner.destroy();
+        this._corner = null;
         this._ungrab();
         this._keys.forEach((_fn, action) => global.display.ungrab_accelerator(action));
         this._keys = null;
@@ -98,7 +122,7 @@ export default class WeTabs extends Extension {
     _buildBar() {
         this._bar = new St.BoxLayout({style_class: 'we-bar', vertical: true, reactive: true});
         this._strip = new St.BoxLayout({style_class: 'we-strip'});
-        this._home = this._button('Plocha', () => this._desktop(), 'we-tab');
+        this._home = this._button(_("Desktop"), () => this._desktop(), 'we-tab');
         this._list = new St.BoxLayout();
         this._strip.add_child(this._home);
         this._strip.add_child(this._list);
@@ -109,7 +133,7 @@ export default class WeTabs extends Extension {
         tools.add_child(this._button('←', () => this._step(-1), 'we-tool'));
         tools.add_child(this._button('→', () => this._step(1), 'we-tool'));
         this._entry = new St.Entry({
-            hint_text: 'Hledej na webu nebo mezi aplikacemi',
+            hint_text: _("Search the web or your apps"),
             style_class: 'we-url', can_focus: true, x_expand: true,
         });
         this._entry.connect('captured-event', (_a, e) => {
@@ -119,8 +143,8 @@ export default class WeTabs extends Extension {
         });
         this._entry.clutter_text.connect('activate', () => this._open(this._entry.get_text()));
         tools.add_child(this._entry);
-        tools.add_child(this._hint(this._button('◫', () => this._split(), 'we-tool'), 'Dvě karty vedle sebe'));
-        tools.add_child(this._hint(this._button('❐', () => this._toggleFloat(), 'we-tool'), 'Plovoucí okno'));
+        tools.add_child(this._hint(this._button('◫', () => this._split(), 'we-tool'), _("Two tabs side by side")));
+        tools.add_child(this._hint(this._button('❐', () => this._toggleFloat(), 'we-tool'), _("Floating window")));
 
         this._bar.add_child(this._strip);
         this._bar.add_child(tools);
@@ -169,6 +193,7 @@ export default class WeTabs extends Extension {
         const m = Main.layoutManager.primaryMonitor;
         this._bar.set_position(m.x, m.y);
         this._bar.set_width(m.width);
+        this._corner.set_position(m.x, m.y);
         this._desk.set_position(m.x + 16, m.y + 96);
         this._resizeTabs();
     }
@@ -203,6 +228,27 @@ export default class WeTabs extends Extension {
         return b;
     }
 
+    _onSwipe(e) {
+        if (e.type() !== Clutter.EventType.TOUCHPAD_SWIPE || e.get_touchpad_gesture_finger_count() !== 3)
+            return Clutter.EVENT_PROPAGATE;
+        const phase = e.get_gesture_phase();
+        if (phase === Clutter.TouchpadGesturePhase.BEGIN) {
+            this._swipeX = this._swipeY = 0;
+        } else if (phase === Clutter.TouchpadGesturePhase.UPDATE) {
+            const [dx, dy] = e.get_gesture_motion_delta();
+            this._swipeX += dx;
+            this._swipeY += dy;
+        } else if (phase === Clutter.TouchpadGesturePhase.END &&
+                   Math.abs(this._swipeY) > Math.max(40, Math.abs(this._swipeX))) {
+            if (this._swipeY < 0)
+                this._openCards();
+            else
+                this._closeCards();
+        }
+        // do stran dal prepina GNOME mezi obrazovkami
+        return Clutter.EVENT_PROPAGATE;
+    }
+
     // --- prehled karet ---
     _openCards() {
         if (this._cardsView)
@@ -224,7 +270,7 @@ export default class WeTabs extends Extension {
         windows.forEach((w, i) => {
             const card = new St.BoxLayout({style_class: 'we-card', vertical: true, width: cw, height: ch});
             const head = new St.BoxLayout();
-            head.add_child(new St.Label({text: w.get_title() || 'Okno', x_expand: true, y_align: Clutter.ActorAlign.CENTER}));
+            head.add_child(new St.Label({text: w.get_title() || _("Window"), x_expand: true, y_align: Clutter.ActorAlign.CENTER}));
             head.add_child(this._button('×', () => w.delete(global.get_current_time()), 'we-close'));
             card.add_child(head);
 
@@ -244,7 +290,7 @@ export default class WeTabs extends Extension {
             view.add_child(card);
         });
         if (!windows.length)
-            view.add_child(new St.Label({text: 'Žádné otevřené karty', style_class: 'we-empty', x: gap, y: gap}));
+            view.add_child(new St.Label({text: _("No open tabs"), style_class: 'we-empty', x: gap, y: gap}));
 
         view.connect('button-press-event', () => {
             this._closeCards();
@@ -315,7 +361,7 @@ export default class WeTabs extends Extension {
         const app = Shell.WindowTracker.get_default().get_window_app(w);
         if (app)
             content.add_child(app.create_icon_texture(16));
-        const label = new St.Label({text: w.get_title() || 'Okno', y_align: Clutter.ActorAlign.CENTER, x_expand: true});
+        const label = new St.Label({text: w.get_title() || _("Window"), y_align: Clutter.ActorAlign.CENTER, x_expand: true});
         content.add_child(label);
         const main = new St.Button({child: content, x_expand: true});
         main.connect('clicked', () => this._show(w));
@@ -323,7 +369,7 @@ export default class WeTabs extends Extension {
         tab.add_child(this._button('×', () => w.delete(global.get_current_time()), 'we-close'));
         this._list.add_child(tab);
         const ids = [
-            w.connect('notify::title', () => label.set_text(w.get_title() || 'Okno')),
+            w.connect('notify::title', () => label.set_text(w.get_title() || _("Window"))),
             w.connect('notify::minimized', () => this._refresh()),
             w.connect('unmanaged', () => this._remove(w)),
         ];
@@ -417,7 +463,7 @@ export default class WeTabs extends Extension {
     _split() {
         const pair = this._last.filter(w => !w.minimized).slice(0, 2);
         if (pair.length < 2) {
-            Main.notify('WE OS', 'Nejdřív klikni na dvě karty, které chceš mít vedle sebe.');
+            Main.notify('WE OS', _("First click the two tabs you want side by side."));
             return;
         }
         const screen = pair[0].get_workspace();

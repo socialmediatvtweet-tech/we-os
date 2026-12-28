@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=WE OS aktualizace
+Exec=/usr/local/bin/we-check
+OnlyShowIn=GNOME;

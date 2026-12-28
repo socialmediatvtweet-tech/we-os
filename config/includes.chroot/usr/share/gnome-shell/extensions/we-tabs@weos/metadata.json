@@ -1,1 +1,1 @@
-{"uuid": "we-tabs@weos", "name": "WE Tabs", "description": "Okna jako karty", "shell-version": ["48"]}
+{"uuid": "we-tabs@weos", "name": "WE Tabs", "description": "Okna jako karty", "shell-version": ["48"], "gettext-domain": "we-os"}

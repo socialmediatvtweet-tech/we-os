@@ -67,3 +67,4 @@ chmod +x /usr/local/bin/we-apk
 chmod +x /usr/local/bin/we-pkg
 chmod +x /usr/local/bin/we-update
 chmod +x /usr/local/bin/we-web /usr/local/bin/we-welcome
+chmod +x /usr/local/bin/we-check
