@@ -88,8 +88,17 @@ Ctrl+Tab dalsi karta, Ctrl+Shift+Tab predchozi, Super+W zavrit, Super+K adresni 
 Ctrl+Tab plati pro karty systemu, v aplikacich uz ho nepouzijes.
 
 ## Jazyky a preklady
-Jazyk se vybira v instalatoru nebo v Nastaveni > System > Region a jazyk.
+V live rezimu z USB se jazyk vybira v boot menu (Language / Jazyk).
+Po instalaci: jazyk se vybira v instalatoru nebo v Nastaveni > System > Region a jazyk.
 Preklady WE OS: 70 jazyku + anglictina (seznam ve slozce `po/`). Texty jsou ve slozce `po/` (vzor `we-os.pot`). Novy jazyk: zkopiruj vzor
 jako `po/xx.po` (xx = kod jazyka) a dopln radky `msgstr`. Bez prekladu se ukaze anglictina.
 Slozku `po/` lze pripojit na Weblate (hosted.weblate.org, pro open source
 projekty byva zdarma po schvaleni).
+
+## Plocha
+Ikony, soubory a widgety presouvas mysi. Pravym tlacitkem na plochu pridas
+aplikaci nebo widget (hodiny, kalendar, poznamka), pravym na polozku ji odeberes.
+
+## Karty a plovouci okna
+Kartu presunes tazenim. Vytazenim dolu (nebo tlacitkem u adresy) z ni udelas plovouci
+okno. Sedou listu okna pretahni zpet nahoru mezi karty, nebo klikni na sipku.

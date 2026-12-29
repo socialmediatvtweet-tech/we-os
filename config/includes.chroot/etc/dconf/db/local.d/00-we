@@ -1,5 +1,6 @@
 [org/gnome/shell]
 enabled-extensions=['we-tabs@weos']
+welcome-dialog-last-shown-version='999'
 favorite-apps=['org.gnome.Nautilus.desktop', 'firefox-esr.desktop', 'org.gnome.Software.desktop', 'org.gnome.Console.desktop', 'org.gnome.Settings.desktop']
 
 [org/gnome/shell/extensions/dash-to-dock]
@@ -44,6 +45,4 @@ natural-scroll=true
 night-light-enabled=true
 night-light-schedule-automatic=true
 
-[org/gnome/desktop/input-sources]
-sources=[('xkb', 'cz'), ('xkb', 'us')]
 

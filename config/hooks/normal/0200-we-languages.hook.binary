@@ -1,0 +1,32 @@
+#!/bin/sh
+# Do boot menu z USB prida vyber jazyka pro live rezim.
+set -e
+for cfg in boot/grub/*.cfg; do
+  [ -f "$cfg" ] && grep -q 'locales=cs_CZ.UTF-8' "$cfg" || continue
+  # prvni polozka menu slouzi jako vzor
+  entry=$(awk '/^[ \t]*menuentry /{f=1; b=""} f{b=b $0 "\n"} f&&/^[ \t]*}/{if (b ~ /locales=cs_CZ/) {printf "%s", b; exit} f=0}' "$cfg")
+  [ -n "$entry" ] || continue
+  {
+    echo 'submenu "Language / Jazyk" {'
+    while IFS='|' read -r name loc kb; do
+      printf '%s\n' "$entry" | sed "1s/menuentry [\"'][^\"']*[\"']/menuentry \"$name\"/; 1s/ --hotkey=[^ {]*//; s/locales=cs_CZ.UTF-8/locales=$loc.UTF-8/; s/keyboard-layouts=cz/keyboard-layouts=$kb/"
+    done <<'END'
+English|en_US|us
+Čeština|cs_CZ|cz
+Slovenčina|sk_SK|sk
+Deutsch|de_DE|de
+Polski|pl_PL|pl
+Français|fr_FR|fr
+Español|es_ES|es
+Italiano|it_IT|it
+Português|pt_PT|pt
+Português (Brasil)|pt_BR|br
+Nederlands|nl_NL|us
+Українська|uk_UA|ua,us
+Русский|ru_RU|ru,us
+Magyar|hu_HU|hu
+Türkçe|tr_TR|tr
+END
+    echo '}'
+  } >> "$cfg"
+done

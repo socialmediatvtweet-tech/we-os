@@ -51,3 +51,27 @@ msgstr "Оновити"
 
 msgid "Press Enter to close. "
 msgstr "Натисніть Enter, щоб закрити. "
+
+msgid "Add app"
+msgstr "Додати програму"
+
+msgid "Add widget"
+msgstr "Додати віджет"
+
+msgid "Clock"
+msgstr "Годинник"
+
+msgid "Calendar"
+msgstr "Календар"
+
+msgid "Note"
+msgstr "Нотатка"
+
+msgid "Write here…"
+msgstr "Пишіть тут…"
+
+msgid "Remove from desktop"
+msgstr "Прибрати зі стільниці"
+
+msgid "Change wallpaper"
+msgstr "Змінити шпалери"

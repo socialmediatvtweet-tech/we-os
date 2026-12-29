@@ -1,0 +1,10 @@
+[Unit]
+Description=WE OS name
+Before=display-manager.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh /usr/local/bin/we-brand
+
+[Install]
+WantedBy=multi-user.target

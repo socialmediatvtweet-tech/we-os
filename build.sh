@@ -2,7 +2,7 @@
 # Sestaveni WE OS. Spoustet jako root na Debianu 13 (trixie), balicek live-build.
 set -euo pipefail
 cd "$(dirname "$0")"
-chmod +x config/hooks/normal/*.hook.chroot
+chmod +x config/hooks/normal/*.hook.*
 
 # Adresa repozitare pro aktualizace (na GitHubu se doplni sama)
 echo "REPO=${GITHUB_REPOSITORY:-}" > config/includes.chroot/etc/we-update.conf

@@ -51,3 +51,27 @@ msgstr "Aggiorna"
 
 msgid "Press Enter to close. "
 msgstr "Premi Invio per chiudere. "
+
+msgid "Add app"
+msgstr "Aggiungi applicazione"
+
+msgid "Add widget"
+msgstr "Aggiungi widget"
+
+msgid "Clock"
+msgstr "Orologio"
+
+msgid "Calendar"
+msgstr "Calendario"
+
+msgid "Note"
+msgstr "Nota"
+
+msgid "Write here…"
+msgstr "Scrivi qui…"
+
+msgid "Remove from desktop"
+msgstr "Rimuovi dalla scrivania"
+
+msgid "Change wallpaper"
+msgstr "Cambia sfondo"

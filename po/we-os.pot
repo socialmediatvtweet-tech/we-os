@@ -51,3 +51,27 @@ msgstr ""
 
 msgid "Press Enter to close. "
 msgstr ""
+
+msgid "Add app"
+msgstr ""
+
+msgid "Add widget"
+msgstr ""
+
+msgid "Clock"
+msgstr ""
+
+msgid "Calendar"
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "Write here…"
+msgstr ""
+
+msgid "Remove from desktop"
+msgstr ""
+
+msgid "Change wallpaper"
+msgstr ""

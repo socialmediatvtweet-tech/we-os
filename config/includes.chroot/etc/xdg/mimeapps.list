@@ -9,3 +9,6 @@ application/x-deb=we-pkg.desktop
 application/x-rpm=we-pkg.desktop
 application/vnd.appimage=we-pkg.desktop
 application/x-iso9660-appimage=we-pkg.desktop
+x-scheme-handler/http=google-chrome.desktop;firefox-esr.desktop;
+x-scheme-handler/https=google-chrome.desktop;firefox-esr.desktop;
+text/html=google-chrome.desktop;firefox-esr.desktop;

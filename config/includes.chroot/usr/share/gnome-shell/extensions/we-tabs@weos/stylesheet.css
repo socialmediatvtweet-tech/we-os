@@ -9,7 +9,12 @@
 .we-tool { padding: 2px 10px; border-radius: 99px; font-size: 13pt; color: #3c4043; }
 .we-tool:hover, .we-close:hover { background-color: rgba(0,0,0,0.08); }
 .we-url { padding: 5px 14px; border-radius: 99px; background-color: #f1f3f4; color: #202124; }
-.we-desk { spacing: 28px; }
+.we-widget { background-color: #ffffff; color: #202124; border-radius: 14px; padding: 12px 16px; spacing: 6px; }
+.we-time { font-size: 30pt; }
+.we-day { width: 28px; text-align: center; padding: 2px 0; }
+.we-day.today { background-color: #21918a; color: #ffffff; border-radius: 99px; }
+.we-note { background-color: #fff4b8; width: 220px; }
+.we-note StEntry { background-color: transparent; color: #202124; min-height: 120px; }
 .we-app { padding: 12px; width: 110px; border-radius: 12px; color: #ffffff; }
 .we-app:hover { background-color: rgba(255,255,255,0.15); }
 .we-bar .panel-button { color: #202124; }
@@ -33,3 +38,4 @@
 .we-card { background-color: #ffffff; color: #202124; border-radius: 14px; padding: 8px; spacing: 6px; }
 .we-card:hover { background-color: #cfe9e7; }
 .we-empty { color: #202124; font-size: 14pt; }
+.we-floatbar { height: 34px; padding: 0 6px 0 14px; background-color: #dee1e6; color: #202124; border-radius: 10px 10px 0 0; }

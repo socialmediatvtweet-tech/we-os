@@ -51,3 +51,27 @@ msgstr "Aktualizovať"
 
 msgid "Press Enter to close. "
 msgstr "Enter zavrie okno. "
+
+msgid "Add app"
+msgstr "Pridať aplikáciu"
+
+msgid "Add widget"
+msgstr "Pridať widget"
+
+msgid "Clock"
+msgstr "Hodiny"
+
+msgid "Calendar"
+msgstr "Kalendár"
+
+msgid "Note"
+msgstr "Poznámka"
+
+msgid "Write here…"
+msgstr "Píš sem…"
+
+msgid "Remove from desktop"
+msgstr "Odobrať z plochy"
+
+msgid "Change wallpaper"
+msgstr "Zmeniť tapetu"

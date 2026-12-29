@@ -22,7 +22,9 @@ main() {
   chmod +x /usr/local/bin/we-*
   [ -f "$tmp/update.sh" ] && sh "$tmp/update.sh"
   dconf update
+  sh /usr/local/bin/we-brand
   systemctl daemon-reload
+  systemctl enable we-brand
   sysctl --system >/dev/null
   update-grub
   flatpak update -y

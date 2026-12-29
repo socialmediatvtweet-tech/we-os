@@ -2,6 +2,7 @@
 export TEXTDOMAIN=we-os
 _() { gettext "$1"; }
 f="$HOME/.config/we-welcome-done"
+mkdir -p "$HOME/.config" && echo yes > "$HOME/.config/gnome-initial-setup-done"
 [ -e "$f" ] && exit 0
 text=$(printf '%s\n' "$(_ 'Tabs are at the top, with the address bar below.')" "$(_ 'Ctrl+Tab: next tab')" "$(_ 'Ctrl+Shift+Tab: previous tab')" "$(_ 'Super+W: close tab')" "$(_ 'Super+K: type in the address bar')" "$(_ 'Install apps from the software store or by double-clicking a file.')")
 zenity --info --no-markup --width=480 --title="$(_ 'Welcome to WE OS')" --text="$text"

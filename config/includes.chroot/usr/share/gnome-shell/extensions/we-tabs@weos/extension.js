@@ -7,18 +7,13 @@ import Shell from 'gi://Shell';
 import St from 'gi://St';
 import {Extension, gettext as _} from 'resource:///org/gnome/shell/extensions/extension.js';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
-
-const DESKTOP_APPS = [
-    ['org.gnome.Nautilus.desktop'],
-    ['google-chrome.desktop', 'firefox-esr.desktop'],
-    ['org.gnome.Software.desktop'],
-    ['org.gnome.Settings.desktop'],
-];
+import {Desktop} from './desktop.js';
 
 export default class WeTabs extends Extension {
     enable() {
         this._tabs = new Map();
-        this._floating = new Set();
+        this._floating = new Map();
+        this._drag = null;
         this._timers = new Set();
         this._signals = [];
         this._last = [];
@@ -30,6 +25,17 @@ export default class WeTabs extends Extension {
         Main.loadTheme();
         // bez docku v prehledu
         Main.overview.dash.hide();
+
+        // po prihlaseni rovnou na plochu, ne do prehledu
+        if (Main.layoutManager._startingUp) {
+            const had = Main.sessionMode.hasOverview;
+            Main.sessionMode.hasOverview = false;
+            this._startupId = Main.layoutManager.connect('startup-complete', () => {
+                Main.sessionMode.hasOverview = had;
+                Main.overview.hide();
+                this._refresh(false);
+            });
+        }
 
         // Super: jen prehled karet misto prehledu GNOME
         this._cardsView = null;
@@ -45,7 +51,8 @@ export default class WeTabs extends Extension {
         this._interface.set_boolean('enable-hot-corners', false);
 
         this._buildBar();
-        this._buildDesktop();
+        this._desktopView = new Desktop();
+        this._desk = this._desktopView.actor;
         this._hidePanel();
         // oznameni az pod listou
         const lower = () => (Main.messageTray._bannerBin.translation_y = this._bar.height);
@@ -81,7 +88,16 @@ export default class WeTabs extends Extension {
     }
 
     disable() {
+        if (this._startupId)
+            Main.layoutManager.disconnect(this._startupId);
+        this._startupId = null;
         this._closeCards();
+        this._endDrag();
+        [...this._floating.keys()].forEach(w => {
+            this._dropFloatBar(w);
+            w.unstick();
+            w.unmake_above();
+        });
         delete Main.overview.toggle;
         if (this._overviewSwipe)
             this._overviewSwipe.enabled = true;
@@ -103,9 +119,9 @@ export default class WeTabs extends Extension {
         this._tabs.forEach((t, w) => t.ids.forEach(id => w.disconnect(id)));
         this._restorePanel();
         Main.layoutManager.removeChrome(this._bar);
-        Main.layoutManager.removeChrome(this._desk);
         this._bar.destroy();
-        this._desk.destroy();
+        this._desktopView.destroy();
+        this._desktopView = null;
         this._tabs = this._floating = this._timers = this._signals = this._last = null;
         this._bar = this._desk = this._strip = this._list = this._home = this._entry = null;
     }
@@ -172,29 +188,13 @@ export default class WeTabs extends Extension {
         return button;
     }
 
-    _buildDesktop() {
-        this._desk = new St.BoxLayout({style_class: 'we-desk', vertical: true});
-        const apps = Shell.AppSystem.get_default();
-        DESKTOP_APPS.forEach(ids => {
-            const app = ids.map(id => apps.lookup_app(id)).find(a => a);
-            if (!app)
-                return;
-            const box = new St.BoxLayout({vertical: true});
-            box.add_child(app.create_icon_texture(64));
-            box.add_child(new St.Label({text: app.get_name(), x_align: Clutter.ActorAlign.CENTER}));
-            const b = new St.Button({child: box, style_class: 'we-app'});
-            b.connect('clicked', () => app.activate());
-            this._desk.add_child(b);
-        });
-        Main.layoutManager.addChrome(this._desk);
-    }
-
     _place() {
         const m = Main.layoutManager.primaryMonitor;
         this._bar.set_position(m.x, m.y);
         this._bar.set_width(m.width);
         this._corner.set_position(m.x, m.y);
-        this._desk.set_position(m.x + 16, m.y + 96);
+        const top = Math.max(84, this._bar.height);
+        this._desktopView.place(m.x, m.y + top, m.width, m.height - top);
         this._resizeTabs();
     }
 
@@ -303,6 +303,7 @@ export default class WeTabs extends Extension {
         });
         Main.layoutManager.addTopChrome(view);
         this._cardsView = view;
+        this._floating.forEach(f => f.place());
         this._cardsGrab = Main.pushModal(view, {actionMode: Shell.ActionMode.NORMAL});
         view.grab_key_focus();
     }
@@ -314,6 +315,7 @@ export default class WeTabs extends Extension {
         Main.layoutManager.removeChrome(this._cardsView);
         this._cardsView.destroy();
         this._cardsView = this._cardsGrab = null;
+        this._floating.forEach(f => f.place());
     }
 
     // --- psani do adresniho radku ---
@@ -363,8 +365,19 @@ export default class WeTabs extends Extension {
             content.add_child(app.create_icon_texture(16));
         const label = new St.Label({text: w.get_title() || _("Window"), y_align: Clutter.ActorAlign.CENTER, x_expand: true});
         content.add_child(label);
-        const main = new St.Button({child: content, x_expand: true});
-        main.connect('clicked', () => this._show(w));
+        const main = new St.Bin({child: content, x_expand: true});
+        tab.reactive = true;
+        this._draggable(tab, {
+            click: () => this._show(w),
+            move: (x, y) => this._dragTab(tab, x, y),
+            drop: (x, y) => {
+                tab.opacity = 255;
+                if (y > this._bar.y + this._bar.height)
+                    this._float(w, x, y);
+                else
+                    this._reorder();
+            },
+        });
         tab.add_child(main);
         tab.add_child(this._button('×', () => w.delete(global.get_current_time()), 'we-close'));
         this._list.add_child(tab);
@@ -373,7 +386,7 @@ export default class WeTabs extends Extension {
             w.connect('notify::minimized', () => this._refresh()),
             w.connect('unmanaged', () => this._remove(w)),
         ];
-        this._tabs.set(w, {tab, main, label, ids});
+        this._tabs.set(w, {tab, label, ids});
         if (isNew)
             this._ownScreen(w);
         if (w.can_maximize())
@@ -386,6 +399,8 @@ export default class WeTabs extends Extension {
         const t = this._tabs.get(w);
         if (!t)
             return;
+        this._dropFloatBar(w);
+        this._endDrag();
         t.ids.forEach(id => w.disconnect(id));
         t.tab.destroy();
         this._tabs.delete(w);
@@ -393,7 +408,6 @@ export default class WeTabs extends Extension {
             this._closeCards();
             this._later(() => this._openCards());
         }
-        this._floating.delete(w);
         this._last = this._last.filter(x => x !== w);
         this._resizeTabs();
         this._refresh();
@@ -407,7 +421,7 @@ export default class WeTabs extends Extension {
     // karty se zuzuji, kdyz jich pribyva
     _resizeTabs() {
         const m = Main.layoutManager.primaryMonitor;
-        const width = Math.max(70, Math.min(210, Math.floor((m.width - 420) / Math.max(1, this._tabs.size))));
+        const width = Math.max(70, Math.min(210, Math.floor((m.width - 420) / Math.max(1, this._tabs.size - this._floating.size))));
         this._tabs.forEach(t => t.tab.set_width(width));
     }
 
@@ -416,7 +430,8 @@ export default class WeTabs extends Extension {
         if (this._tabs.has(focus))
             this._last = [focus, ...this._last.filter(x => x !== focus)];
         const ws = global.workspace_manager.get_active_workspace();
-        const empty = ![...this._tabs.keys()].some(w => !w.minimized && w.get_workspace() === ws);
+        const empty = ![...this._tabs.keys()].some(w => !this._floating.has(w) && !w.minimized && w.get_workspace() === ws);
+        this._floating.forEach(f => f.place());
         this._desk.visible = empty && !overview;
         const mark = (actor, on) => on ? actor.add_style_class_name('active') : actor.remove_style_class_name('active');
         mark(this._home, empty);
@@ -425,13 +440,13 @@ export default class WeTabs extends Extension {
 
     _desktop() {
         Main.overview.hide();
-        this._tabs.forEach((_t, w) => w.minimize());
+        this._tabs.forEach((_t, w) => this._floating.has(w) || w.minimize());
         this._refresh(false);
     }
 
     // sipky: predchozi a dalsi karta, plocha je prvni
     _step(by) {
-        const all = [null, ...this._tabs.keys()];
+        const all = [null, ...[...this._tabs.keys()].filter(w => !this._floating.has(w))];
         const f = global.display.focus_window;
         const now = this._desk.visible ? 0 : Math.max(0, all.indexOf(f));
         const next = all[(now + by + all.length) % all.length];
@@ -444,14 +459,15 @@ export default class WeTabs extends Extension {
     // kazde okno na vlastni obrazovku, v prehledu tvori pas
     _ownScreen(w) {
         const ws = w.get_workspace();
-        const shared = ws && ws.list_windows().some(o => o !== w && this._tabs.has(o));
+        const docked = o => this._tabs.has(o) && !this._floating.has(o);
+        const shared = ws && ws.list_windows().some(o => o !== w && docked(o));
         if (!shared)
             return;
         const wm = global.workspace_manager;
         let target = null;
         for (let i = 0; i < wm.n_workspaces && !target; i++) {
             const c = wm.get_workspace_by_index(i);
-            if (!c.list_windows().some(o => this._tabs.has(o)))
+            if (!c.list_windows().some(o => o !== w && docked(o)))
                 target = c;
         }
         target ??= wm.append_new_workspace(false, global.get_current_time());
@@ -461,7 +477,7 @@ export default class WeTabs extends Extension {
 
     // posledni dve pouzite karty vedle sebe
     _split() {
-        const pair = this._last.filter(w => !w.minimized).slice(0, 2);
+        const pair = this._last.filter(w => !w.minimized && !this._floating.has(w)).slice(0, 2);
         if (pair.length < 2) {
             Main.notify('WE OS', _("First click the two tabs you want side by side."));
             return;
@@ -482,16 +498,151 @@ export default class WeTabs extends Extension {
         const w = this._last[0];
         if (!w)
             return;
-        if (this._floating.delete(w)) {
-            w.maximize(Meta.MaximizeFlags.BOTH);
-            w.unmake_above();
-        } else {
-            this._floating.add(w);
-            const a = w.get_work_area_current_monitor();
-            w.unmaximize(Meta.MaximizeFlags.BOTH);
-            w.move_resize_frame(true, a.x + a.width * 0.2, a.y + a.height * 0.15, a.width * 0.6, a.height * 0.7);
-            w.make_above();
-        }
+        if (this._floating.has(w))
+            this._dock(w);
+        else
+            this._float(w);
+    }
+
+    // okno se odpoji od listy, jako kdyz v prohlizeci vytahnes kartu
+    _float(w, x = null, y = null) {
+        if (this._floating.has(w) || !this._tabs.has(w))
+            return;
+        const a = w.get_work_area_current_monitor();
+        const width = Math.round(a.width * 0.6), height = Math.round(a.height * 0.65);
+        const clamp = (v, lo, hi) => Math.round(Math.max(lo, Math.min(v, hi)));
+        const left = x === null ? a.x + a.width * 0.2 : clamp(x - width / 2, a.x, a.x + a.width - width);
+        const top = y === null ? a.y + a.height * 0.15 : clamp(y + 18, a.y + 34, a.y + a.height - height);
+
+        const bar = new St.BoxLayout({style_class: 'we-floatbar', reactive: true});
+        const title = new St.Label({text: w.get_title() || _("Window"), x_expand: true, y_align: Clutter.ActorAlign.CENTER});
+        bar.add_child(title);
+        bar.add_child(this._button('⤒', () => this._dock(w), 'we-tool'));
+        bar.add_child(this._button('×', () => w.delete(global.get_current_time()), 'we-tool'));
+        let from;
+        this._draggable(bar, {
+            start: () => {
+                const f = w.get_frame_rect();
+                from = [f.x, f.y];
+                w.activate(global.get_current_time());
+            },
+            move: (px, py, dx, dy) => w.move_frame(true, from[0] + dx, Math.max(a.y + 34, from[1] + dy)),
+            drop: (px, py) => {
+                if (py < this._bar.y + this._bar.height)
+                    this._dock(w);
+            },
+        });
+        Main.layoutManager.addTopChrome(bar);
+        const place = () => {
+            const f = w.get_frame_rect();
+            bar.set_position(f.x, f.y - 34);
+            bar.set_width(f.width);
+            bar.visible = !w.minimized && !Main.overview.visible && !this._cardsView;
+        };
+        const ids = [
+            w.connect('position-changed', place),
+            w.connect('size-changed', place),
+            w.connect('notify::minimized', place),
+            w.connect('notify::title', () => title.set_text(w.get_title() || _("Window"))),
+        ];
+        this._floating.set(w, {bar, ids, place});
+
+        this._tabs.get(w).tab.hide();
+        // za plovoucim oknem zustane predchozi karta
+        const behind = this._last.find(o => o !== w && !this._floating.has(o) && !o.minimized);
+        if (behind)
+            Main.activateWindow(behind);
+        w.unmaximize(Meta.MaximizeFlags.BOTH);
+        w.stick();
+        w.make_above();
+        w.move_resize_frame(true, Math.round(left), Math.round(top), width, height);
+        w.activate(global.get_current_time());
+        place();
+        this._resizeTabs();
+        this._refresh();
+    }
+
+    _dock(w) {
+        if (!this._floating.has(w))
+            return;
+        this._dropFloatBar(w);
+        w.unstick();
+        w.unmake_above();
+        this._tabs.get(w).tab.show();
+        this._ownScreen(w);
+        w.maximize(Meta.MaximizeFlags.BOTH);
+        this._show(w);
+        this._resizeTabs();
+        this._refresh();
+    }
+
+    _dropFloatBar(w) {
+        const f = this._floating.get(w);
+        if (!f)
+            return;
+        this._floating.delete(w);
+        this._endDrag();
+        f.ids.forEach(id => w.disconnect(id));
+        Main.layoutManager.removeChrome(f.bar);
+        f.bar.destroy();
+    }
+
+    // klik, nebo tazeni mysi
+    _draggable(actor, {click, start, move, drop}) {
+        actor.connect('button-press-event', (_a, e) => {
+            const source = global.stage.get_event_actor(e);
+            if (e.get_button() !== 1 || source instanceof St.Button)
+                return Clutter.EVENT_PROPAGATE;
+            this._endDrag();
+            const [x, y] = e.get_coords();
+            this._drag = {actor, x, y, moved: false, grab: global.stage.grab(actor)};
+            start?.();
+            return Clutter.EVENT_STOP;
+        });
+        actor.connect('motion-event', (_a, e) => {
+            const d = this._drag;
+            if (d?.actor !== actor)
+                return Clutter.EVENT_PROPAGATE;
+            const [x, y] = e.get_coords();
+            d.moved ||= Math.hypot(x - d.x, y - d.y) > 8;
+            if (d.moved)
+                move(x, y, Math.round(x - d.x), Math.round(y - d.y));
+            return Clutter.EVENT_STOP;
+        });
+        actor.connect('button-release-event', (_a, e) => {
+            const d = this._drag;
+            if (d?.actor !== actor)
+                return Clutter.EVENT_PROPAGATE;
+            this._endDrag();
+            if (d.moved)
+                drop(...e.get_coords());
+            else
+                click?.();
+            return Clutter.EVENT_STOP;
+        });
+    }
+
+    _endDrag() {
+        this._drag?.grab.dismiss();
+        this._drag = null;
+    }
+
+    // tazena karta se presouva mezi ostatnimi; pod listou zpruhledni
+    _dragTab(tab, x, y) {
+        tab.opacity = y > this._bar.y + this._bar.height ? 120 : 255;
+        const tabs = this._list.get_children();
+        const index = tabs.findIndex(t => {
+            const [left] = t.get_transformed_position();
+            return t.visible && x >= left && x < left + t.width;
+        });
+        if (index >= 0 && tabs[index] !== tab)
+            this._list.set_child_at_index(tab, index);
+    }
+
+    // poradi karet plati i pro sipky a prehled
+    _reorder() {
+        const order = this._list.get_children();
+        this._tabs = new Map([...this._tabs].sort((a, b) => order.indexOf(a[1].tab) - order.indexOf(b[1].tab)));
     }
 
     // adresni radek: aplikace, adresa, nebo hledani
@@ -512,8 +663,23 @@ export default class WeTabs extends Extension {
         const isUrl = /^(https?:\/\/)?[^\s\/]+\.[a-z]{2,}(\/\S*)?$/i.test(t);
         const url = isUrl ? (t.startsWith('http') ? t : `https://${t}`)
             : `https://www.google.com/search?q=${encodeURIComponent(t)}`;
-        const chrome = GLib.find_program_in_path('google-chrome-stable');
-        GLib.spawn_async(null, chrome ? [chrome, `--app=${url}`] : ['/usr/local/bin/we-web', url],
-            null, GLib.SpawnFlags.DEFAULT, null);
+        this._openWeb(url);
+    }
+
+    // Open a page in whatever browser is set as default, without toolbars where possible
+    _openWeb(url) {
+        const info = Gio.AppInfo.get_default_for_uri_scheme('https');
+        const id = info?.get_id() ?? '';
+        const exe = info?.get_executable() ?? '';
+        const spawn = argv => GLib.spawn_async(null, argv, null, GLib.SpawnFlags.SEARCH_PATH, null);
+        const chromium = /chrom|brave|vivaldi|edge|opera/i.test(id);
+        if (chromium && exe.endsWith('flatpak'))
+            spawn(['flatpak', 'run', id.replace(/\.desktop$/, ''), `--app=${url}`]);
+        else if (chromium)
+            spawn([exe, `--app=${url}`]);
+        else if (!info || id.startsWith('firefox'))
+            spawn(['/usr/local/bin/we-web', url]);
+        else
+            info.launch_uris([url], global.create_app_launch_context(0, -1));
     }
 }

@@ -28,14 +28,9 @@ systemctl enable ufw apparmor we-android we-chrome
 # Zamknout prime prihlaseni roota
 passwd -l root
 
-# Nazev systemu
-sed -i 's/^PRETTY_NAME=.*/PRETTY_NAME="WE OS™ 1.0"/' /usr/lib/os-release
-
-# Znacka WE OS misto Debianu
-sed -i 's/^NAME=.*/NAME="WE OS"/; /^LOGO=/d' /usr/lib/os-release
-echo 'LOGO=we-logo' >> /usr/lib/os-release
-# v Nastaveni zadne odkazy na Debian
-sed -i '/^\(HOME\|SUPPORT\|BUG_REPORT\)_URL=/d' /usr/lib/os-release
+# Nazev systemu misto Debianu
+sh /usr/local/bin/we-brand
+systemctl enable we-brand
 install -D /usr/share/we-os/logo.svg /usr/share/icons/hicolor/scalable/apps/we-logo.svg
 printf 'WE OS \\n \\l\n\n' > /etc/issue
 echo 'WE OS' > /etc/issue.net
@@ -48,9 +43,11 @@ for f in /usr/share/images/vendor-logos/*.svg; do [ -e "$f" ] && cp /usr/share/w
 C=/etc/calamares
 cp -r $C/branding/debian $C/branding/we
 sed -i 's/^componentName:.*/componentName: we/; /bootloaderEntryName/!s/Debian\( GNU\/Linux\)\?/WE OS/g' $C/branding/we/branding.desc
+sed -i 's/^\( *\)\(version\|shortVersion\):.*/\1\2: "1.0"/; s/^\( *\)\(versionedName\|shortVersionedName\):.*/\1\2: "WE OS 1.0"/' $C/branding/we/branding.desc
 for f in $C/branding/we/*.png; do cp /usr/share/we-os/logo.png "$f"; done
 for f in $C/branding/we/*.svg; do cp /usr/share/we-os/logo.svg "$f"; done
 sed -i 's/^branding:.*/branding: we/' $C/settings.conf
+for f in $C/branding/we/*.qml; do [ -e "$f" ] && sed -i 's/Debian\( GNU\/Linux\)\?/WE OS/g' "$f"; done
 for f in /usr/share/applications/*install*debian*.desktop /usr/share/applications/calamares*.desktop; do
   [ -e "$f" ] && sed -i '/^Name\|^Comment\|^GenericName/s/Debian/WE OS/g; s/^Icon=.*/Icon=we-logo/' "$f"
 done
@@ -67,4 +64,8 @@ chmod +x /usr/local/bin/we-apk
 chmod +x /usr/local/bin/we-pkg
 chmod +x /usr/local/bin/we-update
 chmod +x /usr/local/bin/we-web /usr/local/bin/we-welcome
-chmod +x /usr/local/bin/we-check
+chmod +x /usr/local/bin/we-check /usr/local/bin/we-brand
+# bez uvitaciho pruvodce GNOME
+if [ -f /etc/gdm3/daemon.conf ]; then
+  grep -q '^InitialSetupEnable' /etc/gdm3/daemon.conf || sed -i 's/^\[daemon\]/[daemon]\nInitialSetupEnable=false/' /etc/gdm3/daemon.conf
+fi
